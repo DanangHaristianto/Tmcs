@@ -1,0 +1,9 @@
+/.
+/lib
+/lib/arm-linux-gnueabihf
+/lib/arm-linux-gnueabihf/libparted-fs-resize.so.0.0.4
+/usr
+/usr/share
+/usr/share/doc
+/lib/arm-linux-gnueabihf/libparted-fs-resize.so.0
+/usr/share/doc/libparted-fs-resize0

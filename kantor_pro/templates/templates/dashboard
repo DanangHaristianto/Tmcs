@@ -1,0 +1,7 @@
+<h1>Dashboard</h1>
+<p>Login sebagai: {{user.username}} ({{user.role}})</p>
+
+<a href="/pegawai">Data Pegawai</a><br>
+<a href="/absensi">Absensi</a><br>
+<a href="/upload">Upload File</a><br>
+<a href="/logout">Logout</a>

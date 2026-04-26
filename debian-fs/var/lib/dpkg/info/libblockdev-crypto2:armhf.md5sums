@@ -1,0 +1,4 @@
+9454f4666f90873338c4963f1da4e6bd  usr/lib/arm-linux-gnueabihf/libbd_crypto.so.2.0.0
+8022dc2adcfb060c78d98de48acfeb1c  usr/share/doc/libblockdev-crypto2/changelog.Debian.gz
+922c155bcf341a506fc85204b120a511  usr/share/doc/libblockdev-crypto2/copyright
+29b69dbe716342d052a89ff0900e1270  usr/share/lintian/overrides/libblockdev-crypto2

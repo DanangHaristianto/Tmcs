@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="bg-gray-900 text-white flex">
+
+<div class="w-48 bg-gray-800 p-4 min-h-screen">
+<h2 class="mb-4 font-bold">TMCS</h2>
+<ul class="space-y-2">
+<li><a href="/">Dashboard</a></li>
+<li><a href="/logout">Logout</a></li>
+</ul>
+</div>
+
+<div class="p-4 flex-1 space-y-4">
+
+<h1 class="text-xl">📊 Monitoring System</h1>
+
+<div id="alert" class="hidden bg-red-600 p-3 rounded">
+⚠ RAM Tinggi! Sistem melambat.
+</div>
+
+<div class="grid gap-4">
+
+<!-- GRAFIK -->
+<div class="bg-gray-800 p-4 rounded">
+<h2 class="mb-2">📈 Grafik CPU & RAM</h2>
+<canvas id="chart"></canvas>
+</div>
+
+<!-- DATA -->
+<div class="bg-gray-800 p-4 rounded">
+<h2 class="mb-2">📊 Data Realtime</h2>
+<p>CPU: <span id="cpu">-</span> %</p>
+<p>RAM: <span id="ram">-</span> %</p>
+</div>
+
+<!-- KETERANGAN -->
+<div class="bg-gray-800 p-4 rounded">
+<h2 class="mb-2">📝 Keterangan</h2>
+<p id="status">Memuat...</p>
+<ul class="text-sm text-gray-300 mt-2">
+<li>• CPU = beban proses</li>
+<li>• RAM = penggunaan memori</li>
+<li>• Update tiap 2 detik</li>
+</ul>
+</div>
+
+</div>
+</div>
+
+<script>
+let chart;
+
+async function loadHistory(){
+    let r = await fetch('/api/history');
+    let d = await r.json();
+
+    chart = new Chart(document.getElementById('chart'), {
+        type: 'line',
+        data: {
+            labels: d.cpu.map(()=>''), 
+            datasets: [
+                { label:'CPU', data:d.cpu, borderColor:'orange' },
+                { label:'RAM', data:d.ram, borderColor:'cyan' }
+            ]
+        }
+    });
+}
+
+function updateStatus(cpu, ram){
+    let status = "Normal";
+
+    if(ram > 80){
+        status = "RAM Tinggi ⚠";
+    } else if(cpu > 80){
+        status = "CPU Tinggi ⚠";
+    } else if(cpu > 50 || ram > 50){
+        status = "Sedang";
+    }
+
+    document.getElementById("status").innerText = status;
+}
+
+async function update(){
+    let r = await fetch('/api/monitor');
+    let d = await r.json();
+
+    document.getElementById("cpu").innerText = d.cpu;
+    document.getElementById("ram").innerText = d.ram;
+
+    chart.data.labels.push('');
+    chart.data.datasets[0].data.push(d.cpu);
+    chart.data.datasets[1].data.push(d.ram);
+
+    if(chart.data.labels.length > 50){
+        chart.data.labels.shift();
+        chart.data.datasets[0].data.shift();
+        chart.data.datasets[1].data.shift();
+    }
+
+    chart.update();
+
+    if(d.alert){
+        document.getElementById("alert").classList.remove("hidden");
+    } else {
+        document.getElementById("alert").classList.add("hidden");
+    }
+
+    updateStatus(d.cpu, d.ram);
+}
+
+loadHistory().then(()=>{
+    setInterval(update,2000);
+});
+</script>
+
+</body>
+</html>

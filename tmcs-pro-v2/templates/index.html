@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<script>
+async function load(){
+ let r=await fetch('/api/stats'); let d=await r.json();
+ document.getElementById('cpu').innerText=d.cpu;
+ document.getElementById('ram').innerText=d.ram;
+ document.getElementById('storage').innerText=d.storage;
+ document.getElementById('battery').innerText=d.battery;
+}
+setInterval(load,3000)
+</script>
+<style>
+body{background:#0f172a;color:white;font-family:sans-serif}
+.card{background:#1e293b;padding:10px;margin:10px;border-radius:10px}
+</style>
+</head>
+<body onload="load()">
+<h1>TMCS PRO v2</h1>
+
+<div class="card"><h3>CPU</h3><pre id="cpu"></pre></div>
+<div class="card"><h3>RAM</h3><pre id="ram"></pre></div>
+<div class="card"><h3>Storage</h3><pre id="storage"></pre></div>
+<div class="card"><h3>Battery</h3><pre id="battery"></pre></div>
+
+<a href="/files">FILES</a>
+</body>
+</html>

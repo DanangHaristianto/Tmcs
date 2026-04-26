@@ -1,0 +1,4 @@
+48b3ad3a85b0e05dcc2d55468ab3adaf  usr/lib/arm-linux-gnueabihf/libbd_swap.so.2.0.0
+437aaaa3453f3161d5009d9d91f6aa0f  usr/share/doc/libblockdev-swap2/changelog.Debian.gz
+922c155bcf341a506fc85204b120a511  usr/share/doc/libblockdev-swap2/copyright
+e6e4a2eab4c698e10a1b1e9253ee36c0  usr/share/lintian/overrides/libblockdev-swap2

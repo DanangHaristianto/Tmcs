@@ -1,0 +1,6 @@
+<h2>Login Kantor</h2>
+<form method="post">
+    <input name="username" placeholder="username"><br>
+    <input name="password" type="password" placeholder="password"><br>
+    <button>Login</button>
+</form>

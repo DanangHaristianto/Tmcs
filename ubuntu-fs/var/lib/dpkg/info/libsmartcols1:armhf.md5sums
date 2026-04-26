@@ -1,0 +1,4 @@
+d760a4a0b31443315a8aab0306898d11  usr/lib/arm-linux-gnueabihf/libsmartcols.so.1.1.0
+80a5bd0d3e39bf637c36e9fb83ad0920  usr/share/doc/libsmartcols1/changelog.Debian.gz
+4e3ed275af9c214606341bc158e7acf4  usr/share/doc/libsmartcols1/copyright
+b676ef2a4facbfe24f0881daaeea89e8  usr/share/lintian/overrides/libsmartcols1

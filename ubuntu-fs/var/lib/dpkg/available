@@ -1,0 +1,2672 @@
+Package: apt
+Architecture: armhf
+Version: 2.7.14build2
+Priority: important
+Build-Essential: yes
+Section: admin
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: APT Development Team <deity@lists.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 3576
+Provides: apt-transport-https (= 2.7.14build2)
+Depends: base-passwd (>= 3.6.1) | adduser, gpgv, libapt-pkg6.0t64 (>= 2.7.14build2), ubuntu-keyring, libc6 (>= 2.38), libgcc-s1 (>= 3.5), libgnutls30t64 (>= 3.8.1), libseccomp2 (>= 2.4.2), libstdc++6 (>= 13.1), libsystemd0
+Recommends: ca-certificates
+Suggests: apt-doc, aptitude | synaptic | wajig, dpkg-dev (>= 1.17.2), gnupg | gnupg2 | gnupg1, powermgmt-base
+Conflicts: apt-verify, libnettle8 (<< 3.9.1-2.2~)
+Breaks: apt-transport-https (<< 1.5~alpha4~), apt-utils (<< 1.3~exp2~), aptitude (<< 0.8.10)
+Replaces: apt-transport-https (<< 1.5~alpha4~), apt-utils (<< 1.3~exp2~)
+Filename: pool/main/a/apt/apt_2.7.14build2_armhf.deb
+Size: 1368024
+MD5sum: ea10d92ed30a6184740885720358e58d
+SHA1: ca23b7917f5c57d1fcabc1a449304f51b9ea407f
+SHA256: 7d97fd3200d76e590f532637bdc1782d7057715597d6dae52d2daf4efc5022f4
+SHA512: 4ccab840e858f5b76283e1961a8ae801a90bb80c3ac3826544196e0c80d3974c71042cef4d0407626d67e9606fdacfe9d9204c7c678e5f60ccc804862cd1a1de
+Description: commandline package manager
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 9fb97a88cb7383934ef963352b53b4a7
+
+Package: base-files
+Architecture: armhf
+Version: 13ubuntu10
+Multi-Arch: foreign
+Priority: required
+Essential: yes
+Section: admin
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Santiago Vila <sanvila@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 415
+Provides: base, usr-is-merged
+Pre-Depends: awk
+Depends: libc6 (>= 2.34), libcrypt1 (>= 1:4.4.10-10ubuntu3)
+Breaks: debian-security-support (<< 2019.04.25), initscripts (<< 2.88dsf-13.3), sendfile (<< 2.1b.20080616-5.2~), ubuntu-server (<< 1.453)
+Replaces: base, dpkg (<= 1.15.0), miscutils
+Filename: pool/main/b/base-files/base-files_13ubuntu10_armhf.deb
+Size: 73298
+MD5sum: 7f973275b573bde621b1caceef900a03
+SHA1: ae925893be98aa1a03b0b225b931b7a1da879e97
+SHA256: a59997a00fda8f2b1a2102112c14395d6968737f0c76bd8fccacb16b011e6e59
+SHA512: aa48fc122795babe4b72f50208fd6ab92837f662985ac02aeb5c56de0b37b16bc1b1c3edd84be3298b4e797f9ea48c38bed9fdfb26db4f25a9854d905114789a
+Description: Debian base system miscellaneous files
+Task: minimal
+Description-md5: 6d16337f57b84c4747f56438355b2395
+
+Package: base-passwd
+Architecture: armhf
+Version: 3.6.3build1
+Multi-Arch: foreign
+Priority: required
+Essential: yes
+Section: admin
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Colin Watson <cjwatson@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 241
+Depends: libc6 (>= 2.34), libdebconfclient0 (>= 0.145), libselinux1 (>= 3.1~)
+Recommends: debconf (>= 0.5) | debconf-2.0
+Replaces: base
+Filename: pool/main/b/base-passwd/base-passwd_3.6.3build1_armhf.deb
+Size: 50940
+MD5sum: c7ee82180bf66197cc71aa268414b7db
+SHA1: 0c1bb8cf7cc1c47a1798eec7ccf2e2297df4d17f
+SHA256: eaf1f585aa8924d936035eabaa5ed53f88cd02aedf86a44f5bdcac7af237b38b
+SHA512: 525de611e2c9cc7623b870da6ad4acc32534415fe23fc7fc18b508d3ef4ec49a085030a93feb9b9a99ca945f3c6ad812b6e192fe858f9f0276643aadee187993
+Description: Debian base system master password and group files
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: aad0cc52ee72b2469af5552851e49f03
+
+Package: bash
+Architecture: armhf
+Version: 5.2.21-2ubuntu4
+Multi-Arch: foreign
+Priority: required
+Essential: yes
+Section: shells
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Matthias Klose <doko@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 1304
+Pre-Depends: libc6 (>= 2.38), libtinfo6 (>= 6)
+Depends: base-files (>= 2.1.12), debianutils (>= 5.6-0.1)
+Recommends: bash-completion
+Suggests: bash-doc
+Filename: pool/main/b/bash/bash_5.2.21-2ubuntu4_armhf.deb
+Size: 667664
+MD5sum: 5b36e8d96477a205e0d2a84a0b8061f2
+SHA1: 371c0091d17a2c40cf32d021ebdfce50e1d7f6e3
+SHA256: 09e26292c6ebc2edc2187f78b15c342c9c8938bed4145ebaf1ae90372cf4cbd6
+SHA512: 88c368ac8cf38b019566c3012addc35d25602bff5d7b8116d5ca5f132ea7ccb282c67a0bb807a4c2620595fca30ce56faf0bc51492bf3c61f3941536f69b0fe1
+Homepage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+Description: GNU Bourne Again SHell
+Task: minimal
+Description-md5: 3522aa7b4374048d6450e348a5bb45d9
+
+Package: bsdutils
+Architecture: armhf
+Version: 1:2.39.3-9ubuntu6
+Multi-Arch: foreign
+Priority: required
+Essential: yes
+Section: utils
+Source: util-linux (2.39.3-9ubuntu6)
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: util-linux packagers <util-linux@packages.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 270
+Pre-Depends: libc6 (>= 2.38), libsystemd0
+Recommends: bsdextrautils
+Filename: pool/main/u/util-linux/bsdutils_2.39.3-9ubuntu6_armhf.deb
+Size: 101564
+MD5sum: a7d56be9da638f7b9b93f1f905ff9349
+SHA1: d853a81804ac184e98492b4ae160ae84bcbc3c44
+SHA256: b75f9778a7f6ec83664913b44404bb57ee56f3b1df7a8debc2dc09ef4264dea7
+SHA512: cf5087ffea8c766cf90f58a99df560b2dc6f1cbb3acb320706d6fba56932f6079869f2ca8a8ad4fd7bec604e707c45ad0db215a6abe18792c490fe253a9d480f
+Homepage: https://www.kernel.org/pub/linux/utils/util-linux/
+Description: basic utilities from 4.4BSD-Lite
+Task: minimal
+Description-md5: 07a52b485dd8e72c97ccec74c54564a0
+
+Package: busybox-static
+Architecture: armhf
+Version: 1:1.36.1-6ubuntu3
+Built-Using: glibc (= 2.39-0ubuntu8)
+Priority: standard
+Section: shells
+Source: busybox
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian Install System Team <debian-boot@lists.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 1310
+Provides: busybox
+Conflicts: busybox
+Replaces: busybox
+Filename: pool/main/b/busybox/busybox-static_1.36.1-6ubuntu3_armhf.deb
+Size: 846672
+MD5sum: 6d1812850f279a10cf740b3f499a62ec
+SHA1: 0dad6ec665b4df648530b3a5e27eee150f2f7110
+SHA256: fdcc7a041fa4c652aa8914bf79559703ea226f8516e63279e85b8a0dfc4aac76
+SHA512: cb9b687caa4fab47a883a7cf8d6463caab4ff4b61080f3cec42d004cb814b63064cb91e5922ea7ee1b0dd6b0513f6dda10d20bdb3bb498b45dc971a834728c25
+Homepage: http://www.busybox.net
+Description: Standalone rescue shell with tons of builtin utilities
+Task: standard
+Description-md5: 1ccce12e08e4aa13a2e6bdd5ffb85b65
+
+Package: ca-certificates
+Architecture: all
+Version: 20240203
+Multi-Arch: foreign
+Priority: important
+Section: misc
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Julien Cristau <jcristau@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 386
+Depends: openssl (>= 1.1.1), debconf (>= 0.5) | debconf-2.0
+Breaks: ca-certificates-java (<< 20121112+nmu1)
+Enhances: openssl
+Filename: pool/main/c/ca-certificates/ca-certificates_20240203_all.deb
+Size: 159378
+MD5sum: edd2b67cdf0ca096f2f6763b9e12dfbc
+SHA1: 24d52ed3951e3344a69a4132c1e55cfa7a98c2d4
+SHA256: 641de77d8f142cfd62a1a6f964ba67b20754d3337c480efb529d086075a06c9a
+SHA512: 2b0a813bc2f5481893a1e3c580f05957b9c6c7826941b0c3dec9d1417d0ce6213fcb939ed92ca7eebc94a79d2d1321531de6d6c58aac0e4989458275d875ea34
+Description: Common CA certificates
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: e867d2a359bea1800b5bff209fc65bd1
+
+Package: coreutils
+Architecture: armhf
+Version: 9.4-3ubuntu6
+Multi-Arch: foreign
+Priority: required
+Essential: yes
+Section: utils
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Michael Stone <mstone@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 5548
+Pre-Depends: libacl1 (>= 2.2.23), libattr1 (>= 1:2.4.48), libc6 (>= 2.38), libgmp10 (>= 2:6.3.0+dfsg), libselinux1 (>= 3.1~), libssl3t64 (>= 3.0.0)
+Breaks: usrmerge (<< 39)
+Filename: pool/main/c/coreutils/coreutils_9.4-3ubuntu6_armhf.deb
+Size: 1280324
+MD5sum: 21ed19998b18844c8de00ff5e34f79dc
+SHA1: 8487be0a22dc25686eb636e1bd47759770c96c60
+SHA256: 3cae43c72b2b2152c0717c372e25ea2203f1d99e13a75e6f22e9ff2c52f4a772
+SHA512: e274b21181f60144c67dbfecf7bbd368510c030d5c4d351924b2a2ac5c23188fb55f92ebafc81abd9f0aeacfe22d4b669dc41862f965436e495afb46d1080be3
+Homepage: http://gnu.org/software/coreutils
+Description: GNU core utilities
+Task: minimal, server-minimal
+Description-md5: d0d975dec3625409d24be1238cede238
+
+Package: dash
+Architecture: armhf
+Version: 0.5.12-6ubuntu5
+Multi-Arch: foreign
+Priority: required
+Essential: yes
+Section: shells
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Andrej Shadura <andrewsh@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 138
+Pre-Depends: libc6 (>= 2.38)
+Depends: debianutils (>= 5.6-0.1), dpkg (>= 1.19.1)
+Filename: pool/main/d/dash/dash_0.5.12-6ubuntu5_armhf.deb
+Size: 80776
+MD5sum: 45cff6d5129bac788a1982213541852c
+SHA1: 32f76ae15acff2b6ba49d768abe102c5375549f2
+SHA256: 09dfac78388b30ab89803c3e528a73e05efe25d86e493692be19fb58cc4c03af
+SHA512: 26278f5f3002cd092af7cc6cf7e84d0c03497b4c262622f0e26ec2f2ac33e11c81238ae094f1e23a999ca3539a5b60bc355e1690043ae4480bc6669ca09b1c1a
+Homepage: http://gondor.apana.org.au/~herbert/dash/
+Description: POSIX-compliant shell
+Task: minimal
+Description-md5: 8d4d9c32c6b2b70328f7f774a0cc1248
+
+Package: debconf
+Architecture: all
+Version: 1.5.86ubuntu1
+Multi-Arch: foreign
+Priority: required
+Section: admin
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debconf Developers <debconf-devel@lists.alioth.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 493
+Provides: debconf-2.0
+Recommends: apt-utils, debconf-i18n
+Suggests: debconf-doc, debconf-kde-helper, debconf-utils, libgtk3-perl, libnet-ldap-perl, libterm-readline-gnu-perl, perl, whiptail | dialog
+Conflicts: debconf-tiny, whiptail-utf8 (<= 0.50.17-13)
+Replaces: debconf-tiny
+Filename: pool/main/d/debconf/debconf_1.5.86ubuntu1_all.deb
+Size: 124096
+MD5sum: 9a9d121b367a8761a272fc780f673451
+SHA1: b4417db42b4d1de42aebadb843fa3dc1aad51df9
+SHA256: bb390da466a7461bfc87aa3e6b7cd145dae84af3e26bf437f2c0c218ba226294
+SHA512: 6b35b41b17cbfbc62b91c91a35c1da2f7ae348649c1748a7b23e39a96fe8fe9a3393e03b138f674564fb678fd34e6ca0ffc62114da8e0874062851c3d39054d8
+Description: Debian configuration management system
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 85b82bf406dfc9a635114f44ab7fb66d
+
+Package: debianutils
+Architecture: armhf
+Version: 5.17build1
+Multi-Arch: foreign
+Priority: required
+Essential: yes
+Section: utils
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Ileana Dumitrescu <ileanadumitrescu95@gmail.com>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 201
+Pre-Depends: libc6 (>= 2.38)
+Breaks: ifupdown (<< 0.8.36+nmu1), printer-driver-pnm2ppa (<< 1.13-12), x11-common (<< 1:7.7+23~)
+Filename: pool/main/d/debianutils/debianutils_5.17build1_armhf.deb
+Size: 89026
+MD5sum: 139e27c759f5746cfcdbb44a2e2778be
+SHA1: c7d2b2b6be7f6ce3940f78ccb9b05c89baf6d9af
+SHA256: 2bfdc62753d8a8aa59bb4691848e8b650ee535fa3a444cfd1043007adbdc9886
+SHA512: 677c54c234e52945db7ba63d86a00e5341c427a7f9a5d379acc916cfab98010436872932f89a6c35d1c04f9bb8e5c7caa33027374c273509b2fc0dfd0b89be58
+Description: Miscellaneous utilities specific to Debian
+Task: minimal
+Description-md5: 133cfb7cff1ec5713bc396f059f97013
+
+Package: diffutils
+Architecture: armhf
+Version: 1:3.10-1build1
+Priority: required
+Essential: yes
+Section: utils
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Santiago Vila <sanvila@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 368
+Pre-Depends: libc6 (>= 2.38)
+Suggests: diffutils-doc, wdiff
+Replaces: diff
+Filename: pool/main/d/diffutils/diffutils_3.10-1build1_armhf.deb
+Size: 166946
+MD5sum: b5277ff104390645a92fe0a2069728bf
+SHA1: 1dccd93151257733cd9a315a8d5a05b691c50406
+SHA256: 8f654387c0e0ffd140bb264173650b5dcbc51af5d5a662bf47fcb394f9d4cd02
+SHA512: 94216c65e2a207451a5b50b9892da839616265f0e771dda64bd2712d9d32e0cca58e85f71625a2787c926ba2856b9b6c770aadf816a929040f208968d05ce019
+Homepage: https://www.gnu.org/software/diffutils/
+Description: File comparison utilities
+Task: minimal
+Description-md5: 5cf0bc18e36aa2957e62b309d6aa34f9
+
+Package: dpkg
+Architecture: armhf
+Version: 1.22.6ubuntu6
+Multi-Arch: foreign
+Priority: required
+Essential: yes
+Section: admin
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Dpkg Developers <debian-dpkg@lists.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 5952
+Pre-Depends: libbz2-1.0, libc6 (>= 2.38), liblzma5 (>= 5.4.0), libmd0 (>= 0.0.0), libselinux1 (>= 3.1~), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4)
+Depends: tar (>= 1.28-1)
+Suggests: apt, debsig-verify
+Breaks: libapt-pkg5.0 (<< 1.7~b), lsb-base (<< 10.2019031300)
+Filename: pool/main/d/dpkg/dpkg_1.22.6ubuntu6_armhf.deb
+Size: 1229612
+MD5sum: df5aff914651cd1fa3ef2115489db5cf
+SHA1: faaa6e17188fefaa481f90f3c20cac42af760d49
+SHA256: d7395b9fbff7e29321808f3ae21240a9078eee2cb9271b1549304f347066315c
+SHA512: 7249e5926d804f030192aa1a1e321b99a6ef4b64e9a28434470dda0b3e68efd2e32cf67fe9caace62a20d4f815f46e99128c6f17190fff864305dd8b3443b039
+Homepage: https://wiki.debian.org/Teams/Dpkg
+Description: Debian package management system
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 2f156c6a30cc39895ad3487111e8c190
+
+Package: e2fsprogs
+Architecture: armhf
+Version: 1.47.0-2.4~exp1ubuntu4
+Multi-Arch: foreign
+Priority: required
+Section: admin
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Theodore Y. Ts'o <tytso@mit.edu>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 1131
+Pre-Depends: libblkid1 (>= 2.36), libc6 (>= 2.38), libcom-err2 (>= 1.43.9), libext2fs2t64 (= 1.47.0-2.4~exp1ubuntu4), libss2 (>= 1.38), libuuid1 (>= 2.16)
+Depends: logsave
+Recommends: e2fsprogs-l10n
+Suggests: gpart, parted, fuse2fs, e2fsck-static
+Filename: pool/main/e/e2fsprogs/e2fsprogs_1.47.0-2.4~exp1ubuntu4_armhf.deb
+Size: 571074
+MD5sum: 502f673d2bc632bbde71dacf2d01d550
+SHA1: 94d0731a6e9bd4c185e074169d6b9dab918277cc
+SHA256: 622f62d6fb16fe63b8dce59ee66ed02aca3609e1e01b7bfdf9288029ba8af7ca
+SHA512: d96782ea2dce43afd72be89e496d4bdab67a26e958d295548d85a29c42a6001748530b90a11e9b0e33c21f49bb1abf59ad4b04f299b67a3dbe04cd1c92262dd7
+Homepage: http://e2fsprogs.sourceforge.net
+Description: ext2/ext3/ext4 file system utilities
+Task: cloud-minimal, minimal, server-minimal
+Important: yes
+Description-md5: 92d0fdf684262bbfa702eaea3f50b97e
+
+Package: findutils
+Architecture: armhf
+Version: 4.9.0-5build1
+Multi-Arch: foreign
+Priority: required
+Essential: yes
+Section: utils
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Andreas Metzler <ametzler@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 476
+Pre-Depends: libc6 (>= 2.38), libselinux1 (>= 3.1~)
+Breaks: binstats (<< 1.08-8.1), guilt (<< 0.36-0.2), libpython3.4-minimal (<< 3.4.4-2), libpython3.5-minimal (<< 3.5.1-3), lsat (<< 0.9.7.1-2.1), mc (<< 3:4.8.11-1), switchconf (<< 0.0.9-2.1)
+Filename: pool/main/f/findutils/findutils_4.9.0-5build1_armhf.deb
+Size: 293458
+MD5sum: 2b27e661254a366fd5e79dc17d283da2
+SHA1: c476d4c3fe032273ac9e76f576b2dee74cbd6be8
+SHA256: 0bdeefbb90521e0e573fdaa5ed7f9115fd0625f85259005c0b2d1bfec09a958a
+SHA512: b87b5dd693396df11ad9239b7f80cd5d51261f6eee625d20c83652caf3af07272d328c0a1148bc6b619c75b38f6a388e0e67aa60ac43b18774821b14b0bc3a43
+Homepage: https://savannah.gnu.org/projects/findutils/
+Description: utilities for finding files--find, xargs
+Task: minimal
+Description-md5: ad1a783819241ffdf3ff5f37a676af59
+
+Package: gcc-14-base
+Architecture: armhf
+Version: 14-20240412-0ubuntu1
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: gcc-14
+Origin: Ubuntu
+Maintainer: Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 110
+Breaks: gnat (<< 7)
+Filename: pool/main/g/gcc-14/gcc-14-base_14-20240412-0ubuntu1_armhf.deb
+Size: 47582
+MD5sum: f9a68b6566d1331226228c5c1a28084e
+SHA1: 4b57f7aa9442350b36d4c1acb68f70b2ff3a6215
+SHA256: 2fe15d034f6e0e7504f1e1635e3b55628c09c70eb3857a77f3b9eae8518eb03f
+SHA512: dc953579fab79b5ca644511e5de0865591fbfcf7e8f65bbb4c13c3158ce848e29fae9a21acf70e95331f5c0d6c9c213cc976925f02c1be0c9f0f39c827653a9d
+Homepage: http://gcc.gnu.org/
+Description: GCC, the GNU Compiler Collection (base package)
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: b6e93638a6d08ea7a18929d7cf078e5d
+
+Package: gpgv
+Architecture: armhf
+Version: 2.4.4-2ubuntu17
+Multi-Arch: foreign
+Priority: important
+Build-Essential: yes
+Section: utils
+Source: gnupg2
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 372
+Depends: libassuan0 (>= 2.5.0), libbz2-1.0, libc6 (>= 2.38), libgcrypt20 (>= 1.10.3), libgpg-error0 (>= 1.46), libnpth0t64 (>= 0.90), zlib1g (>= 1:1.1.4)
+Suggests: gnupg
+Breaks: python-debian (<< 0.1.29)
+Filename: pool/main/g/gnupg2/gpgv_2.4.4-2ubuntu17_armhf.deb
+Size: 223604
+MD5sum: 49a8c67b778a15a78dda2290eef92fdf
+SHA1: c143d06c2516e55a27ed04c0c5d527cc50ad2a83
+SHA256: b3883231db52c9fd5843ebc7b5045d6ce355ec6a543aea1b7baf1ae59b405615
+SHA512: 7cc6fa3539531da6a6edff8a88b144bcbfd637b3c4ac52647a493fe45067d939ec1f933ce5acc63153a212ab1983cd4c55af6b40125b0583b8928194e766db20
+Homepage: https://www.gnupg.org/
+Description: GNU privacy guard - signature verification tool
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 4ea8f4f4d6a0a387a4a3aeba3e6cc888
+
+Package: grep
+Architecture: armhf
+Version: 3.11-4build1
+Multi-Arch: foreign
+Priority: required
+Essential: yes
+Section: utils
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Anibal Monsalve Salazar <anibal@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 288
+Provides: rgrep
+Pre-Depends: libc6 (>= 2.38), libpcre2-8-0 (>= 10.32)
+Conflicts: rgrep
+Filename: pool/main/g/grep/grep_3.11-4build1_armhf.deb
+Size: 157208
+MD5sum: 488aad329551235cc6e73026dd1c1199
+SHA1: f9e3d5040e190eee2b81bf482be0f321f4587af4
+SHA256: 8a3f2b6d610797b4cc61cf05e2d8b49bf84d73a6c259e20d9b48e269e672f6f3
+SHA512: 73f018afc1429dc2b98394dcbbc2a155464e577da2fd66ad8ed64201c94a58987a4579da736ca8b607274283824ae297add6f876216480ee8cf764d1b817060d
+Homepage: https://www.gnu.org/software/grep/
+Description: GNU grep, egrep and fgrep
+Task: minimal
+Description-md5: f9188c5583d41955f3b3fe60b9d445f1
+
+Package: gzip
+Architecture: armhf
+Version: 1.12-1ubuntu3
+Priority: required
+Essential: yes
+Section: utils
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Milan Kupcevic <milan@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 215
+Pre-Depends: libc6 (>= 2.38)
+Depends: dpkg (>= 1.15.4) | install-info
+Suggests: less
+Conflicts: zutils (<< 1.12-3.1~)
+Filename: pool/main/g/gzip/gzip_1.12-1ubuntu3_armhf.deb
+Size: 95834
+MD5sum: 5e2407798668af9c7aab5fce36307d65
+SHA1: 920a352919904a6f31509d5684f5c17d15be080b
+SHA256: 64a27f19076a4eff8316237ac166049766614765b9326e62fa577c3ad4b984b9
+SHA512: ad17bc2604797af59f8e249d4ca960ba1c2625a5663417c0d23c1b5377301f8574ec039678e55d4a33f48d7bba7cec5d79687d80d0ec839c7775a22b92f34922
+Homepage: https://www.gnu.org/software/gzip/
+Description: GNU compression utilities
+Task: minimal
+Description-md5: 100720c9e2c6508f1a1f3731537b38e5
+
+Package: hostname
+Architecture: armhf
+Version: 3.23+nmu2ubuntu2
+Priority: required
+Essential: yes
+Section: admin
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Michael Meskes <meskes@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 37
+Pre-Depends: libc6 (>= 2.34)
+Breaks: nis (<< 3.17-30)
+Replaces: nis (<< 3.17-30)
+Filename: pool/main/h/hostname/hostname_3.23+nmu2ubuntu2_armhf.deb
+Size: 10400
+MD5sum: 4c703eb8170115750e2c82c2385cd46c
+SHA1: f0003637cc6eed5312ac296d3f58c49bf245e994
+SHA256: 326cfcc6e324d1ee885a5ce142f38d9ed3332fa88925e6609eac28a26735e78d
+SHA512: ae6ff67bff5a2a7a91979e099b69b243622f1a8f3fa7d54ac5caa98c9355be0e6990efaafc8acad9171a3d1b507448c8b629ab564fcadbfc9080db244573809a
+Description: utility to set/show the host name or domain name
+Task: minimal
+Description-md5: a5a22acc3c69a7f40f07f1a8dfc93af1
+
+Package: init-system-helpers
+Architecture: all
+Version: 1.66ubuntu1
+Multi-Arch: foreign
+Priority: required
+Essential: yes
+Section: admin
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 130
+Filename: pool/main/i/init-system-helpers/init-system-helpers_1.66ubuntu1_all.deb
+Size: 39402
+MD5sum: 542981daa1d5635d5af29aa3a5383939
+SHA1: 5d1697913788f2c669a8c7855667de2d69546f73
+SHA256: 8eb801f9ce084dab9bf4cbc3ec0ee5ac75516a4cc1f25e3f92298c632e75b700
+SHA512: 03fb3b345b3936c480ae22ebff24390a90fc17ead3b5458649c0f1c8019730089207b94524cfa38255ddc85acf5eade1a268c251b2d740477c155ec1f58dd59d
+Description: helper tools for all init systems
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: facafbf6c4b9fd95c34e95938629ecef
+
+Package: libacl1
+Architecture: armhf
+Version: 2.3.2-1build1
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: acl
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Guillem Jover <guillem@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 57
+Depends: libc6 (>= 2.38)
+Filename: pool/main/a/acl/libacl1_2.3.2-1build1_armhf.deb
+Size: 15106
+MD5sum: d933a55009b887928930bf337e88e030
+SHA1: af29edf84c5ada2ee36a7fc927c350cb835846dc
+SHA256: 1451322eaa12099b365e7ce4a4a37914711c96faf1344de57065e22ab3376e73
+SHA512: 2c8ebba6f06a0fbaa2422b542ebcacd16c89fb1dc6608a270429e4b5e499cc4b79a86571ae9641900803909d04103364e3baec376a4acc943003807ce047b2e2
+Homepage: https://savannah.nongnu.org/projects/acl/
+Description: access control list - shared library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 819a4a0833dcbd5db23e4a5fd341c3aa
+
+Package: libapparmor1
+Architecture: armhf
+Version: 4.0.0-beta3-0ubuntu3
+Multi-Arch: same
+Priority: important
+Section: libs
+Source: apparmor
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian AppArmor Team <pkg-apparmor-team@lists.alioth.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 89
+Depends: libc6 (>= 2.38)
+Breaks: libapparmor-perl (<< 3.0.3-3)
+Replaces: libapparmor-perl (<< 3.0.3-3)
+Filename: pool/main/a/apparmor/libapparmor1_4.0.0-beta3-0ubuntu3_armhf.deb
+Size: 45078
+MD5sum: b2f1f9be8d56ac577217ac550b27bcac
+SHA1: 62970fe98f90f88bdca21d3a63616f944eb8b1f9
+SHA256: 98f69d2c95504db9b849424d9a79aefed35132b91a5dcfc6771e7a0795dd1c65
+SHA512: 275dc2d82434ce50526ebd45251cce6e448d2481a0e8a59a081ba2de40b21c7c5c9b7c8485c4a09736762e63185463cb2be9ab874844f174cb14f99f86ddb571
+Homepage: https://apparmor.net/
+Description: changehat AppArmor library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: f5c1acf1bc73c3aa32ae8c2037c1d85a
+
+Package: libapt-pkg6.0t64
+Architecture: armhf
+Version: 2.7.14build2
+Multi-Arch: same
+Priority: important
+Build-Essential: yes
+Section: libs
+Source: apt
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: APT Development Team <deity@lists.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 2681
+Provides: libapt-pkg (= 2.7.14build2)
+Depends: libbz2-1.0, libc6 (>= 2.38), libgcc-s1 (>= 3.5), libgcrypt20 (>= 1.10.0), liblz4-1 (>= 0.0~r127), liblzma5 (>= 5.1.1alpha+20120614), libstdc++6 (>= 13.1), libsystemd0 (>= 221), libudev1 (>= 183), libxxhash0 (>= 0.7.1), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.3.4)
+Recommends: apt (>= 2.7.14build2)
+Conflicts: libnettle8 (<< 3.9.1-2.2~)
+Breaks: appstream (<< 0.9.0-3~), apt (<< 1.6~), aptitude (<< 0.8.9), dpkg (<< 1.20.8), libapt-inst1.5 (<< 0.9.9~), libapt-pkg6.0 (<< 2.7.14build2)
+Replaces: libapt-pkg6.0
+Filename: pool/main/a/apt/libapt-pkg6.0t64_2.7.14build2_armhf.deb
+Size: 986156
+MD5sum: 32d1e6c995b218f86642d6569176a92d
+SHA1: 5aac9b1923765cef57995dd9848089ac2bf64ee6
+SHA256: a3730688dd96785ad6619655974e678f8d18ad8a66c38add529cc56445194787
+SHA512: e5da749d5541f07b383bc57a5fb9b1f7bef997cfa2e7ff93b9c0523d050f0d357653a327e353fc204ad0d4b44f803bf68144899c6db7c32fb778692ac4f7ede7
+Description: package management runtime library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: eaacd63db236f47bdcc19e3bea7026a7
+
+Package: libargon2-1
+Architecture: armhf
+Version: 0~20190702+dfsg-4build1
+Multi-Arch: same
+Priority: important
+Section: libs
+Source: argon2
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 48
+Depends: libc6 (>= 2.34)
+Breaks: cryptsetup-initramfs (<< 2:2.6.1-2)
+Filename: pool/main/a/argon2/libargon2-1_0~20190702+dfsg-4build1_armhf.deb
+Size: 22580
+MD5sum: aed5caddbf4bc8e44063dcfb925117cc
+SHA1: bb5fce5c94ec0554eeed98569c43e020abdd198b
+SHA256: adb2bf12ebd66cc9ddb8a6310378597e3003fb7c8ffd9743fad00f97a276ea8e
+SHA512: 4ae275e4f4afa646f7b270496cbbc438fb1db149be3020a0736c5356033c3b3cd596d91d928c351371fef602142268040211cb371b4c6d98a333fd257cf8ad30
+Homepage: https://github.com/P-H-C/phc-winner-argon2
+Description: memory-hard hashing function - runtime library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: ba6f90a8ea69fe69c76dcab5eb045ea6
+
+Package: libassuan0
+Architecture: armhf
+Version: 2.5.6-1build1
+Multi-Arch: same
+Priority: important
+Build-Essential: yes
+Section: libs
+Source: libassuan
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian GnuPG-Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 67
+Depends: libc6 (>= 2.38), libgpg-error0 (>= 1.33)
+Filename: pool/main/liba/libassuan/libassuan0_2.5.6-1build1_armhf.deb
+Size: 31268
+MD5sum: a9eb627be2cc46ade7e4afe194f8d70e
+SHA1: 8f520d92fb31d803dffd543e8362dc5067f46777
+SHA256: 173dd23805fe029d0db9ae36a667390cdc6827a896dcba9875fb458bb8747742
+SHA512: 4a19b4a0e41af0c8e856cba2d935f471c8abdb143a7f7dcaafe7d776964a7ad88e22fef562ff79fb74f944f50e735442622bebbe1a194fea510e72e5c7d3d88f
+Homepage: https://www.gnupg.org/related_software/libassuan/index.html
+Description: IPC library for the GnuPG components
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: dd1c4727a9c86656f6d8382c59b404ca
+
+Package: libattr1
+Architecture: armhf
+Version: 1:2.5.2-1build1
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: attr
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Guillem Jover <guillem@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 47
+Depends: libc6 (>= 2.4)
+Filename: pool/main/a/attr/libattr1_2.5.2-1build1_armhf.deb
+Size: 10246
+MD5sum: b9e3bb0ef3594e7e321fdb1a62a6ec3d
+SHA1: 1511e955aca387ba22098014bf9c87cda1b5ed0b
+SHA256: 1922532c8d5a0dd4d83e440a0e2327828703207fdeeaf362ff9935f4a0936f45
+SHA512: 46463324d9b4467e6565820254b1b3d4d2e0c0112476f3d85829a1ac8c74283d8a28fa5564e5ecab36b2446fee3b6afb89a1fde140691c811b4367658a442546
+Homepage: https://savannah.nongnu.org/projects/attr/
+Description: extended attribute handling - shared library
+Task: minimal, server-minimal
+Description-md5: d4aef101ff5430158eae72e808000f6c
+
+Package: libaudit-common
+Architecture: all
+Version: 1:3.1.2-2.1build1
+Multi-Arch: foreign
+Priority: required
+Section: libs
+Source: audit
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Laurent Bigonville <bigon@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 17
+Filename: pool/main/a/audit/libaudit-common_3.1.2-2.1build1_all.deb
+Size: 5736
+MD5sum: 16b796bbe2af6eda46a2104f63aafe72
+SHA1: 206fd199c85e9c9446813b2ae95c36f38fe521cd
+SHA256: f2dd99597b416cff8cefeb350c1e4eb7e15fc6f7a57cd37f4a4c11f4a8049a92
+SHA512: c5294a352372ee19c83a3b5a7607718ad829c50a5f2721aebf68a7489b88c4e461605e80f0d47cfcac64d9051c904913f6355c1eff4810e50983e589f489a5fd
+Homepage: https://people.redhat.com/sgrubb/audit/
+Description: Dynamic library for security auditing - common files
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: f1e698fe58902299a06c8f79f079ac9a
+
+Package: libaudit1
+Architecture: armhf
+Version: 1:3.1.2-2.1build1
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: audit
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Laurent Bigonville <bigon@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 130
+Depends: libaudit-common (>= 1:3.1.2-2.1build1), libc6 (>= 2.38), libcap-ng0 (>= 0.7.9)
+Filename: pool/main/a/audit/libaudit1_3.1.2-2.1build1_armhf.deb
+Size: 44382
+MD5sum: 4405cebd22b5be07789f696059550922
+SHA1: 306beb736b72d4444075c0e2f357ccb687907efa
+SHA256: 5ca189efb80e6c156a216f1fe3216bb76a2625843186cba1e05a21db80284db2
+SHA512: 232112ecb4fc16cbf7d97cc48b35d231a3e1398fafa2c7d8a24d7679efeb4a8cbf793d0ac8238b604508f35dde77fed2baf1cb228818e8513beaa3b6cb9a4ca0
+Homepage: https://people.redhat.com/sgrubb/audit/
+Description: Dynamic library for security auditing
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: ec521af3cbcca51c5a26a117f114a9b5
+
+Package: libblkid1
+Architecture: armhf
+Version: 2.39.3-9ubuntu6
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: util-linux
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: util-linux packagers <util-linux@packages.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 291
+Depends: libc6 (>= 2.38)
+Filename: pool/main/u/util-linux/libblkid1_2.39.3-9ubuntu6_armhf.deb
+Size: 160332
+MD5sum: 60152f2a588cbddc74eb3b9032b1f7fa
+SHA1: 219889368c091c0fdd657a5f81d6a8d0f8aa02fb
+SHA256: 012e98e022ae7031c5169991629538c59b71f0c4a766b6f78c3b6ee8b588c45d
+SHA512: f572917692c518ed9c875bc92aab90a4dd74b4539c76534707ef9b02b3c9ebe1b30d2a8e8527de90ca59b6c6a229bd3e949bdf76d2027db5fba3e38906bb0a63
+Homepage: https://www.kernel.org/pub/linux/utils/util-linux/
+Description: block device ID library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: a511054d3223ae05280eebc8f3e2c80e
+
+Package: libbz2-1.0
+Architecture: armhf
+Version: 1.0.8-5.1
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: bzip2
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Anibal Monsalve Salazar <anibal@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 66
+Depends: libc6 (>= 2.4)
+Filename: pool/main/b/bzip2/libbz2-1.0_1.0.8-5.1_armhf.deb
+Size: 31076
+MD5sum: 567659054b6ba331df1f6799ab10fd3d
+SHA1: a25a24c76f4ff34c06de59075693da0469fa8605
+SHA256: 2abffab94c58ba9871a04544eef3ce0a199070d264da2fe4be19ed6ba17b32a0
+SHA512: 807d7f668831f0f2ac96fe8652dc02c35a4b5dcbb1d82e43be6f9fec1ffe35d524008b0166aaa78e581e7035bb13945bd14aacc3a8cb564b3340de930bdf74b8
+Homepage: https://sourceware.org/bzip2/
+Description: high-quality block-sorting file compressor library - runtime
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 88cb63f2e4d8cedcf07307314fc3c3d3
+
+Package: libc-bin
+Architecture: armhf
+Version: 2.39-0ubuntu8
+Multi-Arch: foreign
+Priority: required
+Essential: yes
+Section: libs
+Source: glibc
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 1405
+Depends: libc6 (>> 2.39), libc6 (<< 2.40)
+Suggests: manpages
+Breaks: dh-lua (<< 27+nmu1~)
+Filename: pool/main/g/glibc/libc-bin_2.39-0ubuntu8_armhf.deb
+Size: 529582
+MD5sum: 0aac9e53a4bc7030845797851517699b
+SHA1: da633e13e07addbd45152d7136a8ac8a10515b28
+SHA256: 56e1e2a0796a8ca56feb93d08068b7684030ceffe268d8b078f9bdb9fd1fad7b
+SHA512: 85a4688921d1822344fd5bfb2fcee74d26340c3f62592c09752d42b7d1a1a8deeeb1ebcf7be572184ad3827b66eb7dc5b26e1626376fd38b9b6e23cceeb3aa9e
+Homepage: https://www.gnu.org/software/libc/libc.html
+Description: GNU C Library: Binaries
+Task: minimal
+Original-Vcs-Browser: https://salsa.debian.org/glibc-team/glibc
+Original-Vcs-Git: https://salsa.debian.org/glibc-team/glibc.git
+Description-md5: 23bffd7c48b5ed8394d07f8132ceb64c
+
+Package: libc6
+Architecture: armhf
+Version: 2.39-0ubuntu8
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: glibc
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 8951
+Provides: libc6-armhf
+Depends: libgcc-s1
+Recommends: libidn2-0 (>= 2.0.5~)
+Suggests: glibc-doc, debconf | debconf-2.0, locales, libnss-nis, libnss-nisplus
+Breaks: chrony (<< 4.2-3~), cyrus-imapd (<< 3.6.1-2ubuntu1), fakechroot (<< 2.19-3.5), firefox (<< 91~), firefox-esr (<< 91~), gnumach-image-1.8-486 (<< 2:1.8+git20210923~), gnumach-image-1.8-486-dbg (<< 2:1.8+git20210923~), gnumach-image-1.8-xen-486 (<< 2:1.8+git20210923~), gnumach-image-1.8-xen-486-dbg (<< 2:1.8+git20210923~), hurd (<< 1:0.9.git20220301-2), locales (<< 2.39), locales-all (<< 2.39), nscd (<< 2.39), python3-iptables (<< 1.0.0-2), scipy (<< 1.10.1-10build1), tinydns (<< 1:1.05-14), valgrind (<< 1:3.19.0-1~)
+Filename: pool/main/g/glibc/libc6_2.39-0ubuntu8_armhf.deb
+Size: 2827784
+MD5sum: f5c888c684e7e5b99d4f1ac92bda63ae
+SHA1: bf1bdf54a56a4094eddb4bbe4b324f91c133ae97
+SHA256: 77aa11468315dc1241e24d7963d01512f81541e64d960c9d7685c380fb490b50
+SHA512: 8694acf737d77192f4739259cfd25dd0f02362d32d8122c91b415d672dea88520ab51d82e0001ef6f35da7a4ad4c4be5a849448355c99b36f9a8bc2c44aaed47
+Homepage: https://www.gnu.org/software/libc/libc.html
+Description: GNU C Library: Shared libraries
+Task: cloud-minimal, minimal, server-minimal
+Original-Vcs-Browser: https://salsa.debian.org/glibc-team/glibc
+Original-Vcs-Git: https://salsa.debian.org/glibc-team/glibc.git
+Description-md5: fc3001b0b90a1c8e6690b283a619d57f
+
+Package: libcap-ng0
+Architecture: armhf
+Version: 0.8.4-2build2
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: libcap-ng
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Håvard F. Aasen <havard.f.aasen@pfft.no>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 42
+Depends: libc6 (>= 2.38)
+Filename: pool/main/libc/libcap-ng/libcap-ng0_0.8.4-2build2_armhf.deb
+Size: 13598
+MD5sum: 293425d02c79d2d78e0d5ffe7392ad81
+SHA1: dc300a5cc4188d26dceaa4e0eba48e005e8b6cfd
+SHA256: 7d9083cf59cec932e031d657ee7c763249e1b84a268bcaf5368e74c984ab5a4a
+SHA512: 5bdb95d0cf8e2b4a99e4eb314d9f018307b7780261b2acd4799b122d5715a689dfc62da24632ba4f8e3ba1a1fdea295aaf9cb9f4808564b3f2ec4599062036cf
+Homepage: https://people.redhat.com/sgrubb/libcap-ng
+Description: alternate POSIX capabilities library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 43e332337e845c9ae5422001e67a1209
+
+Package: libcap2
+Architecture: armhf
+Version: 1:2.66-5ubuntu2
+Multi-Arch: same
+Priority: required
+Section: libs
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Christian Kastner <ckk@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 67
+Depends: libc6 (>= 2.38)
+Filename: pool/main/libc/libcap2/libcap2_2.66-5ubuntu2_armhf.deb
+Size: 25848
+MD5sum: 4954367368f0b65e4e71c2048f4e8637
+SHA1: 2b6ad6c7115a37f5d5e3178c0967cbee953e05a7
+SHA256: 91b11366d19aa9ed2fce46b21e56915ca6f7a4b89ecfe724753df6574a2e1435
+SHA512: 8af9c0e60ff5d86ae91a1d7881db32c4ef23f367f4bd1351fc96c6f7bb69b248cdc84a6287073ce6f55669ff2c39a29543111edcc46139632d9b7a2abbbcb149
+Homepage: https://sites.google.com/site/fullycapable/
+Description: POSIX 1003.1e capabilities (library)
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: cd474c07928607f123b20712016d716e
+
+Package: libcom-err2
+Architecture: armhf
+Version: 1.47.0-2.4~exp1ubuntu4
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: e2fsprogs
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Theodore Y. Ts'o <tytso@mit.edu>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 48
+Provides: libcom-err2t64 (= 1.47.0-2.4~exp1ubuntu4), libcomerr2 (= 1.47.0-2.4~exp1ubuntu4)
+Depends: libc6 (>= 2.38)
+Breaks: libcom-err2t64 (<< 1.47.0-2.4~exp1), libcomerr2 (<< 1.43.9-1~)
+Replaces: libcom-err2t64, libcomerr2 (<< 1.43.9-1~)
+Filename: pool/main/e/e2fsprogs/libcom-err2_1.47.0-2.4~exp1ubuntu4_armhf.deb
+Size: 21942
+MD5sum: 709b2a75c783271402b8d7c4352de7ce
+SHA1: dbf78289c1c9870145551bbb8f02c60469950daa
+SHA256: 2d59bae0f2d0ba057574a06e14475af4e501720756934bf3451ba0b8a687b0bd
+SHA512: 696e28ad7bae313fb1de4dd355150eb1ddae2fb2ea1ad301bb7eec5a6a11c8a54f9a40be2deccceeb490875526264ea09501c9e0c8bd35b87fff960a2f1e59fb
+Homepage: http://e2fsprogs.sourceforge.net
+Description: common error description library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 5611f795c9947cfb9a2980a01506a1b9
+
+Package: libcrypt1
+Architecture: armhf
+Version: 1:4.4.36-4build1
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: libxcrypt
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Marco d'Itri <md@linux.it>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 205
+Depends: libc6 (>= 2.38)
+Conflicts: libpam0g (<< 1.4.0-10)
+Replaces: libc6 (<< 2.29-4)
+Filename: pool/main/libx/libxcrypt/libcrypt1_4.4.36-4build1_armhf.deb
+Size: 92630
+MD5sum: 1a0fa57d6e44fba6b424b0a8c36c799a
+SHA1: a1e625bddd9e085805d4b82831e5e32a2136f086
+SHA256: 198990e999add09e21b0ab3522c94333a0e135656c7f00960f534cec15477a74
+SHA512: f846670d56d7e5867b2081e98829c5fea0713eb69ea43c71630fffea4f13c9ae7368e468e347ab6128821b8033718e5fbc14cf6ad4613c9ee8cbbb12eaeee9cd
+Description: libcrypt shared library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: deac8c9adc422e925bdaf6bffdd3e875
+
+Package: libcryptsetup12
+Architecture: armhf
+Version: 2:2.7.0-1ubuntu4
+Multi-Arch: same
+Priority: important
+Section: libs
+Source: cryptsetup
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian Cryptsetup Team <pkg-cryptsetup-devel@alioth-lists.debian.net>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 428
+Depends: libargon2-1 (>= 0~20171227), libblkid1 (>= 2.24.2), libc6 (>= 2.38), libdevmapper1.02.1 (>= 2:1.02.98), libjson-c5 (>= 0.15), libssl3t64 (>= 3.0.0), libuuid1 (>= 2.16)
+Filename: pool/main/c/cryptsetup/libcryptsetup12_2.7.0-1ubuntu4_armhf.deb
+Size: 238498
+MD5sum: 330509779023b505aa186d323c4a2649
+SHA1: 2cc9b747fee149c896fed5856618d40746bd4938
+SHA256: 7ca122c3e5d9ee22db8c839a373227c6e5abb9de488372ef2119e10ad94d0f20
+SHA512: 77c0d5b7893f14877e522ccd048bcbdc762cad68c0e0ae9fa00ab9e0a6ab76995b765c71e22f14c1c32e3a73770c681ef4284532e29bf47972bad96901b6d759
+Homepage: https://gitlab.com/cryptsetup/cryptsetup
+Description: disk encryption support - shared library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 4d51c661b0adee027561376db6e58853
+
+Package: libdebconfclient0
+Architecture: armhf
+Version: 0.271ubuntu3
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: cdebconf
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian Install System Team <debian-boot@lists.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 29
+Depends: libc6 (>= 2.38)
+Filename: pool/main/c/cdebconf/libdebconfclient0_0.271ubuntu3_armhf.deb
+Size: 10872
+MD5sum: e585c6c54c4522faa08a1b442e7d933f
+SHA1: e808896864b9984f057e5e97e19c95e2abf0abfa
+SHA256: fc5bd9488e2e0a09882237047823674e4f7f40928af8ddee6f9d70211582ecee
+SHA512: 33b23801ba6970290de9fe70b8a7423e1da4db20e5b3bf929afd47dc60d8664c00a1e58e9e8ae540f413cbc780bbaeb44a7fe52b238d5d24dc64057022a98782
+Description: Debian Configuration Management System (C-implementation library)
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: b6846d950dc3d5d61a275932cc66b18d
+
+Package: libdevmapper1.02.1
+Architecture: armhf
+Version: 2:1.02.185-3ubuntu3
+Multi-Arch: same
+Priority: important
+Section: libs
+Source: lvm2 (2.03.16-3ubuntu3)
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian LVM Team <team+lvm@tracker.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 346
+Depends: libc6 (>= 2.38), libselinux1 (>= 3.1~), libudev1 (>= 183)
+Recommends: dmsetup (>= 2:1.02.185-3ubuntu3~)
+Filename: pool/main/l/lvm2/libdevmapper1.02.1_1.02.185-3ubuntu3_armhf.deb
+Size: 135272
+MD5sum: 5f48115781b4b43e7c537d4e36ebd2d6
+SHA1: cdf2a39677d1d61a49ff939f31864daa2c592960
+SHA256: ad5e59c81f09cf9cb2d5cf05c41bf1e29d2af48b121231dff9f5b0c423e30e64
+SHA512: 9e985dd31018c8dbc6890503e339fffade921387dca435cd18820bc0e0958494510d0ad3c208eba0c0673b823475f73fc80575c81b282940e01243aea56ccfc1
+Homepage: https://sourceware.org/lvm2/
+Description: Linux Kernel Device Mapper userspace library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 20966f6bb804eef3609ec2e2db69378f
+
+Package: libext2fs2t64
+Architecture: armhf
+Version: 1.47.0-2.4~exp1ubuntu4
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: e2fsprogs
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Theodore Y. Ts'o <tytso@mit.edu>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 386
+Provides: e2fslibs (= 1.47.0-2.4~exp1ubuntu4)
+Depends: libc6 (>= 2.38)
+Breaks: e2fslibs (<< 1.43.9-1~), libext2fs2 (<< 1.47.0-2.4~exp1ubuntu4)
+Replaces: e2fslibs (<< 1.43.9-1~), libext2fs2
+Filename: pool/main/e/e2fsprogs/libext2fs2t64_1.47.0-2.4~exp1ubuntu4_armhf.deb
+Size: 201522
+MD5sum: 2dce4ce9f17eb4116532cb6a2b9bfbb8
+SHA1: 9e688cff52668bdb3390791aa77516a2d41b07a5
+SHA256: e7d6547a98fa5c95eb3899e6bb3376892b6dafd853f46659f724ef0145854165
+SHA512: cf2bbce5a162d0386429db4590ae17ed6213473768230d595d6fead126ce345196357190dd0ef14d385a8116b74ca6d9b05e6a9a0a0409f27afa9e2db171d29c
+Homepage: http://e2fsprogs.sourceforge.net
+Description: ext2/ext3/ext4 file system libraries
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: ba4f61a3e0b238831f03143cbdce696e
+
+Package: libfdisk1
+Architecture: armhf
+Version: 2.39.3-9ubuntu6
+Multi-Arch: same
+Priority: important
+Section: libs
+Source: util-linux
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: util-linux packagers <util-linux@packages.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 397
+Depends: libblkid1 (>= 2.24.2), libc6 (>= 2.38), libuuid1 (>= 2.16)
+Filename: pool/main/u/util-linux/libfdisk1_2.39.3-9ubuntu6_armhf.deb
+Size: 196016
+MD5sum: 4cc78843800825900a80bbca1daf35b0
+SHA1: 3351f19c4de966c7875aba2af232b305e95dc394
+SHA256: 66783e66d65292ab200d25ee177dd1d6e01b959b7c4e9d31b9230219a20acd43
+SHA512: 093555753704c6623f7b8ec3a94183a331504cfaea988896e2266c6010786015cb2f58a258411713d1a4401b1f1bb956b60b674f5adddbd5b328a7da263098c6
+Homepage: https://www.kernel.org/pub/linux/utils/util-linux/
+Description: fdisk partitioning library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 97986f600b6cd55d9613b5b8eac3b74a
+
+Package: libffi8
+Architecture: armhf
+Version: 3.4.6-1build1
+Multi-Arch: same
+Priority: important
+Build-Essential: yes
+Section: libs
+Source: libffi
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 51
+Provides: libffi8ubuntu1 (= 3.4.6-1build1)
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.5)
+Breaks: libffi8ubuntu1 (<< 3.4.2-1)
+Replaces: libffi8ubuntu1 (<< 3.4.2-1)
+Filename: pool/main/libf/libffi/libffi8_3.4.6-1build1_armhf.deb
+Size: 21218
+MD5sum: 0de42c6bf3e60aaf74e932aa18b0e732
+SHA1: da992b19bf721a595c980eb3ca535c145e7fe699
+SHA256: a5af6885f9b3f5e2910c767c74824c6415eeaaa54181bdfb31bdc6d481fc2bba
+SHA512: 423493f3f3fa306af0807a55f246ef6e392e24645850bb34c1e1db8270637480e338a67de9e8f69a3902718e96829a1f389fdacb326ca908f00870e2a42d7fc1
+Homepage: https://sourceware.org/libffi/
+Description: Foreign Function Interface library runtime
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: aa11fa9e12227fc9a1de7b2cb193c270
+
+Package: libgcc-s1
+Architecture: armhf
+Version: 14-20240412-0ubuntu1
+Multi-Arch: same
+Priority: required
+Protected: yes
+Section: libs
+Source: gcc-14
+Origin: Ubuntu
+Maintainer: Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 147
+Provides: libgcc1 (= 1:14-20240412-0ubuntu1)
+Depends: gcc-14-base (= 14-20240412-0ubuntu1), libc6 (>= 2.34)
+Replaces: libgcc1 (<< 1:10)
+Filename: pool/main/g/gcc-14/libgcc-s1_14-20240412-0ubuntu1_armhf.deb
+Size: 41510
+MD5sum: be85692465c0ff0a25d4ca6166992e29
+SHA1: 91d3c4e5a2c8115d404bddbce633855fcdb3da83
+SHA256: 0c5b9ce5fe1f45b3b743c6fdc18c1d41eca56220a5df03e5c9a72f9c3414d3bd
+SHA512: 7164e265415d710a9003406333438ece2da1b94deb2f7f9ef5509dc0152511d0c95cd0d3bc9c6a90122631d39632ab988a43d81601e1f7a732c3fb58a8870497
+Homepage: http://gcc.gnu.org/
+Description: GCC support library
+Task: cloud-minimal, minimal, server-minimal
+Important: yes
+Description-md5: bbd60d723e97d8e06c04228ee4c76f10
+
+Package: libgcrypt20
+Architecture: armhf
+Version: 1.10.3-2build1
+Multi-Arch: same
+Priority: required
+Section: libs
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian GnuTLS Maintainers <pkg-gnutls-maint@lists.alioth.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 835
+Depends: libc6 (>= 2.38), libgpg-error0 (>= 1.27)
+Suggests: rng-tools
+Filename: pool/main/libg/libgcrypt20/libgcrypt20_1.10.3-2build1_armhf.deb
+Size: 453752
+MD5sum: 74a70bc06f38cec71b4ef1627e5fb3cf
+SHA1: 4636e149f99e850ce7966c9ac584ab17e6ad4024
+SHA256: d222a77bb5b73d1e235c4084bb000f08301e6727a9ce913b25265d1d273517cf
+SHA512: 146dd3f209fb9062cef4fd2f874841918a2ea1c0e1595a6acb4c221624b243073922d647a5f2482964a5430cd0148b55de49ff3cc996d2dca8abd4efadfa7068
+Homepage: https://gnupg.org/software/libgcrypt/
+Description: LGPL Crypto library - runtime library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 98bb5dd0ae9e4cb030e532a58cd590be
+
+Package: libgmp10
+Architecture: armhf
+Version: 2:6.3.0+dfsg-2ubuntu6
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: gmp
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 326
+Depends: libc6 (>= 2.38)
+Breaks: postgresql-pgmp (<< 1.0.3-1)
+Filename: pool/main/g/gmp/libgmp10_6.3.0+dfsg-2ubuntu6_armhf.deb
+Size: 206830
+MD5sum: a752e2c39d5ed0a00ba52e88955ce5ef
+SHA1: 4ade3a4e2a69be85d8c53a3f12ac8c246d27ed1c
+SHA256: c9f5b7782608819532c8b7c480791f02e2913220488a88a0bf95eff452c29fb1
+SHA512: a424c78b684e5caa69a1be474b6c15b620e4e628711faf98c582dec445161a9f414e6b87b958494d4edb4e5bcd7fc96af01127e6eaaaa8f0b9c5965739e9615a
+Homepage: https://gmplib.org/
+Description: Multiprecision arithmetic library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: cf6b3a218331a8f680398794acac47a0
+
+Package: libgnutls30t64
+Architecture: armhf
+Version: 3.8.3-1.1ubuntu3
+Multi-Arch: same
+Priority: important
+Build-Essential: yes
+Section: libs
+Source: gnutls28
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian GnuTLS Maintainers <pkg-gnutls-maint@lists.alioth.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 1824
+Depends: libc6 (>= 2.38), libgmp10 (>= 2:6.3.0+dfsg), libhogweed6t64 (>= 3.6), libidn2-0 (>= 2.0.0), libnettle8t64 (>= 3.9~), libp11-kit0 (>= 0.25.1), libtasn1-6 (>= 4.14), libunistring5 (>= 1.1)
+Suggests: gnutls-bin
+Breaks: libgnutls30 (<< 3.8.3-1.1ubuntu3)
+Replaces: libgnutls30
+Filename: pool/main/g/gnutls28/libgnutls30t64_3.8.3-1.1ubuntu3_armhf.deb
+Size: 946504
+MD5sum: 5c6c1b388a1c5f69de2fa90609cd917d
+SHA1: e14cb96e9aa0d79540789652fa3de6765250fd4e
+SHA256: dd12a5df17e84c37d2a08917e16379a5eaa13ee9e67f40c751177e7b4451b4a4
+SHA512: 4ab7d8f3770818bb999e1cd84a26bfd3d7dde281153cbf82651ab20e5b211c0a9ff97c6eb8721668f049760541559fed48b818a70b0dca5e53c8de3e6dd6c9ed
+Homepage: https://www.gnutls.org/
+Description: GNU TLS library - main runtime library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 62280ac2a597a21eda709c611a5c0008
+
+Package: libgpg-error0
+Architecture: armhf
+Version: 1.47-3build2
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: libgpg-error
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 132
+Depends: libc6 (>= 2.38)
+Recommends: libgpg-error-l10n
+Filename: pool/main/libg/libgpg-error/libgpg-error0_1.47-3build2_armhf.deb
+Size: 61606
+MD5sum: 13d8ec1f81a85134dceaab8c7e83a8a1
+SHA1: e8b28bb546b58329e48adb8509817f88068a4cb0
+SHA256: dba7b01513057c730a8ca154dae370c55680230b9856f3e30413e2e187b783c0
+SHA512: 8a412b938f4d24820d02840150da94405a2976950d2dd01e0a719e2971e82ebdd4f39ca77b7859527fd969e4bde74a3eb5906f45fb701095ef35c4ac81648b6e
+Homepage: https://www.gnupg.org/related_software/libgpg-error/
+Description: GnuPG development runtime library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 25a68a249e16424360132bea187a6d2b
+
+Package: libhogweed6t64
+Architecture: armhf
+Version: 3.9.1-2.2build1
+Multi-Arch: same
+Priority: important
+Build-Essential: yes
+Section: libs
+Source: nettle
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Magnus Holmgren <holmgren@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 276
+Depends: libc6 (>= 2.34), libgmp10 (>= 2:6.3.0+dfsg), libnettle8t64
+Breaks: libhogweed6 (<< 3.9.1-2.2build1)
+Replaces: libhogweed6
+Filename: pool/main/n/nettle/libhogweed6t64_3.9.1-2.2build1_armhf.deb
+Size: 186850
+MD5sum: 29f7e70c4404a6cb0eb9aea8c7622460
+SHA1: a04fba2398e9b6b37f90ec818602e3c8aff7dbb1
+SHA256: e038eb5d755a1488dbb7c521f318f55a0750293b6fb71486d029f94e840c6f9f
+SHA512: 1cf0353dd17a34e1cc53a071eb29cf9834447949ed306d87c2cb217304998e9880111a91685d4b02ae53324f9dc5ad11c63029d7dd8f4fb7ce4acb963acfa982
+Homepage: http://www.lysator.liu.se/~nisse/nettle/
+Description: low level cryptographic library (public-key cryptos)
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 2a20554eaadbd355079396956d5d3edb
+
+Package: libidn2-0
+Architecture: armhf
+Version: 2.3.7-2build1
+Multi-Arch: same
+Priority: important
+Build-Essential: yes
+Section: libs
+Source: libidn2
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian Libidn team <help-libidn@gnu.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 268
+Depends: libc6 (>= 2.34), libunistring5 (>= 1.1)
+Filename: pool/main/libi/libidn2/libidn2-0_2.3.7-2build1_armhf.deb
+Size: 96210
+MD5sum: f3e8fee62eb98cbdd0ce6a2799bd64d5
+SHA1: 2f9668cae8942d85032e53c0bc3ef5ca91b7ff26
+SHA256: 13fe57406cfc24c15b9992f77af18d62ca2d8693fe0627ebeeb60136ae4ce1f4
+SHA512: 1d5e9e64aead36ff87cb49ea1cad08ab26f728501453612f8f528cef29944fd065ef03ad714fbe309a9aabf5dc61814ebf85840c1982e29cffa1aa255dc006f9
+Homepage: https://www.gnu.org/software/libidn/#libidn2
+Description: Internationalized domain names (IDNA2008/TR46) library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 6db3016f9ad1788327b1e04cd1c8616e
+
+Package: libjson-c5
+Architecture: armhf
+Version: 0.17-1build1
+Multi-Arch: same
+Priority: important
+Section: libs
+Source: json-c
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Nicolas Mora <babelouest@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 72
+Depends: libc6 (>= 2.38)
+Filename: pool/main/j/json-c/libjson-c5_0.17-1build1_armhf.deb
+Size: 31320
+MD5sum: b11fb50866c4e052506a9ba8ce7b1c61
+SHA1: babc163af9430fb89ab9497ec4a2f4ac5b9960c0
+SHA256: 93cacc4f0ded1e697d0996c8eda357864d68581bd3ae33d55b536fd5b8337454
+SHA512: 9ab25525cf21e98a312db94121eeb021eb8e4e449b96a458bceab0be78dbc77914ccdbdf79e0d5f4d7e42b3188c34dc14e8ce4b33520d48c17edba30b5503632
+Homepage: https://github.com/json-c/json-c/wiki
+Description: JSON manipulation library - shared library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: ac049068ef755540cdb41614a65accbf
+
+Package: libkmod2
+Architecture: armhf
+Version: 31+20240202-2ubuntu7
+Multi-Arch: same
+Priority: important
+Section: libs
+Source: kmod
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Marco d'Itri <md@linux.it>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 99
+Depends: libc6 (>= 2.38), liblzma5 (>= 5.4.5-0.2), libssl3t64 (>= 3.0.0), libzstd1 (>= 1.5.5)
+Filename: pool/main/k/kmod/libkmod2_31+20240202-2ubuntu7_armhf.deb
+Size: 45062
+MD5sum: 1a5da36523482aac111f2e7b6fc474c3
+SHA1: 894239934e88fbdfb76fbaf72cf2ba856505fde8
+SHA256: 44b65ad61ae5aacc624963d3c75ce2ee27e9b7152b0cdd91f6f8f3cacb1274d4
+SHA512: f92233a02050da31705c6beee085f62f78ae5ab7d510869271b6a63bb5f0744aab8092bad0155cfdb604dd0cf00c70d6ad80f5a76c6e70526de32519973b64c0
+Description: libkmod shared library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: e60216aabe72168f06218f037958581e
+
+Package: liblz4-1
+Architecture: armhf
+Version: 1.9.4-1build1
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: lz4
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Nobuhiro Iwamatsu <iwamatsu@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 110
+Depends: libc6 (>= 2.4)
+Breaks: liblz4-1a
+Replaces: liblz4-1a
+Filename: pool/main/l/lz4/liblz4-1_1.9.4-1build1_armhf.deb
+Size: 57990
+MD5sum: f33415d383f22c40bc6f4b48f808ebc7
+SHA1: cab9162f40c5dc048e4491e33c3b71437570e5e7
+SHA256: 2b70f194c27c6b06edba271423a23046623984460596be733daeaa0360032ecb
+SHA512: 5c379710e1f8fb850043841a671aed2c5950cdabef50f6a91ff04100bb334f652b485fb9cb592106899931e3cbf289155022584f00cbc84a7683e793c15bca24
+Homepage: https://github.com/lz4/lz4
+Description: Fast LZ compression algorithm library - runtime
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: c21cacb9494ced3b87993140a583422c
+
+Package: liblzma5
+Architecture: armhf
+Version: 5.6.1+really5.4.5-1
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: xz-utils
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Jonathan Nieder <jrnieder@gmail.com>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 297
+Depends: libc6 (>= 2.34)
+Breaks: liblzma2 (<< 5.1.1alpha+20110809-3~)
+Filename: pool/main/x/xz-utils/liblzma5_5.6.1+really5.4.5-1_armhf.deb
+Size: 111426
+MD5sum: d109b5d096480b829ab1402b5c77c78a
+SHA1: 270139901bfec59e006560920c71a606ca0a0ed8
+SHA256: 384ead2400a63458f68c50317146fdeefaf17c5832f2e2a5f33ad2f30dc087bc
+SHA512: 723b1c0a80656f6db7aa8390bc23fb8faf1f4709d4181556e239039394009d1e2d12c1a136ea925ec3f554d9a9cff5c8de4433a5a0bda165107afe28b3d9ad03
+Homepage: https://tukaani.org/xz/
+Description: XZ-format compression library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 0ceca09eb4ab99863be3578fa55e7d2b
+
+Package: libmd0
+Architecture: armhf
+Version: 1.1.0-2build1
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: libmd
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Guillem Jover <guillem@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 58
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libm/libmd/libmd0_1.1.0-2build1_armhf.deb
+Size: 23014
+MD5sum: c34787e175092375b1187d352f3e18b1
+SHA1: 040324c6fae8d286c349fc102c44c5b9f5e3819e
+SHA256: bd22c798a5ede29246bf9df5ce5472b5a7be5db4176ca3d53e443b97ab40787c
+SHA512: 762dc93f3adac619a5ede654e20655075b562a1c41708f0e204359812dd71b952d681bf5721e21614b0dca59d4c123b213cfcd7ff5b932f1ce6b080db3452c5e
+Homepage: https://www.hadrons.org/software/libmd/
+Description: message digest functions from BSD systems - shared library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 9f178d99a8400fec0a8ae1aa28518f9b
+
+Package: libmount1
+Architecture: armhf
+Version: 2.39.3-9ubuntu6
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: util-linux
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: util-linux packagers <util-linux@packages.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 346
+Depends: libblkid1 (>= 2.17.2), libc6 (>= 2.38), libselinux1 (>= 3.1~)
+Suggests: cryptsetup-bin
+Filename: pool/main/u/util-linux/libmount1_2.39.3-9ubuntu6_armhf.deb
+Size: 171378
+MD5sum: 9989fdc2af7b3e42aeb321edd9070b91
+SHA1: 57457b49e561c481b357e61fb9b0ad400033bce2
+SHA256: 7b202f7884dc91b75dede51aed87d06cc0b629e4f1cf7dd5f97fad948f22cdb0
+SHA512: d76f52fdeff79f8adfd44dd9920075bdac6520851b597802af9ba9f41411abde7b2c7634066e28b9e47c414ad008224298a2a3b2f118cc8cc1306395b7b78415
+Homepage: https://www.kernel.org/pub/linux/utils/util-linux/
+Description: device mounting library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 7e446c44302ff94779f1434f2e05d553
+
+Package: libncursesw6
+Architecture: armhf
+Version: 6.4+20240113-1ubuntu2
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: ncurses
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Ncurses Maintainers <ncurses@packages.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 262
+Depends: libtinfo6 (= 6.4+20240113-1ubuntu2), libc6 (>= 2.34)
+Recommends: libgpm2
+Filename: pool/main/n/ncurses/libncursesw6_6.4+20240113-1ubuntu2_armhf.deb
+Size: 118570
+MD5sum: e75bdb9250de846e8849aa6b1f802c4a
+SHA1: 22698799c061c4b844fc884072a390f9f3490688
+SHA256: 5c9caf97c283b1bcb7bb68dd9f55f40cb62c61188afb6b5aa16b839f12df7e78
+SHA512: 58a40e056474f63cc24ca385a18e3e79c1ed36d2ce30fc01b039b952795f6748f01a900509cbda88557eff56e5e9facd8189bc5832c386a156ce0598614e181a
+Homepage: https://invisible-island.net/ncurses/
+Description: shared libraries for terminal handling (wide character support)
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 1a69a793355bf1fff9186f00b71dd14a
+
+Package: libnettle8t64
+Architecture: armhf
+Version: 3.9.1-2.2build1
+Multi-Arch: same
+Priority: important
+Build-Essential: yes
+Section: libs
+Source: nettle
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Magnus Holmgren <holmgren@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 343
+Depends: libc6 (>= 2.17)
+Breaks: libnettle8 (<< 3.9.1-2.2build1)
+Replaces: libnettle8
+Filename: pool/main/n/nettle/libnettle8t64_3.9.1-2.2build1_armhf.deb
+Size: 186934
+MD5sum: a5fc4f17cf7e7da41668cee49067a891
+SHA1: 473a0be2f9b716678f3ab2c5249943841b25d455
+SHA256: e42190f8dc07e08a56a51dc5ffd9e706eb7a6091537830d866c775d773ff501f
+SHA512: a8aa175864751a637c4139026663207e989fae1b1f324c3a345b63aaf42d87147f06c01777f9d264fa72852e88d81a43c72dff08637049c79787b9f2dfb0d7d2
+Homepage: http://www.lysator.liu.se/~nisse/nettle/
+Description: low level cryptographic library (symmetric and one-way cryptos)
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 9dcb77a61a93b06eb5b005f9c8c509a4
+
+Package: libnpth0t64
+Architecture: armhf
+Version: 1.6-3.1build1
+Multi-Arch: same
+Priority: important
+Build-Essential: yes
+Section: libs
+Source: npth
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Eric Dorland <eric@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 29
+Depends: libc6 (>= 2.34)
+Breaks: libnpth0 (<< 1.6-3.1build1)
+Replaces: libnpth0
+Filename: pool/main/n/npth/libnpth0t64_1.6-3.1build1_armhf.deb
+Size: 6998
+MD5sum: a06eee10a9be9b22f76cc0445227f940
+SHA1: 8834ec663952e413511bb28aff39596595859e83
+SHA256: 121859d5a371171c29e3ba422977ad6941f42a7dc36d48f75000263cb4321270
+SHA512: 8caf04ec4e4997b6ae6820dab79fde33430b16703bb5c8cfca0e7883833fd56b9a5715b4cdf189774394f17bd2580232ff1a53795c97f503e7c6cc51b2418e66
+Homepage: https://www.gnupg.org/
+Description: replacement for GNU Pth using system threads
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: e400e57d74199d823c78062edee27015
+
+Package: libp11-kit0
+Architecture: armhf
+Version: 0.25.3-4ubuntu2
+Multi-Arch: same
+Priority: important
+Build-Essential: yes
+Section: libs
+Source: p11-kit
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian GnuTLS Maintainers <pkg-gnutls-maint@lists.alioth.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 1010
+Depends: libc6 (>= 2.38), libffi8 (>= 3.4)
+Filename: pool/main/p/p11-kit/libp11-kit0_0.25.3-4ubuntu2_armhf.deb
+Size: 258272
+MD5sum: c70774f79bf0ce2b03423d72bb4c0811
+SHA1: acba9b6a5eb264076a75d9c87b67b537598b45cc
+SHA256: 62363f55d00e882964fe8011001516afb3442180c85c1b80eb57ded249785eb1
+SHA512: 7b99149a3199b4f643986fd74ff005e5c9478a587f04eff479215eb02ae7d53169092d3e1806c857d05b0680808002483b8da5fc128c90e352189713d1851a75
+Homepage: https://p11-glue.github.io/p11-glue/p11-kit.html
+Description: library for loading and coordinating access to PKCS#11 modules - runtime
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 35d0359f0f7422b8380df1a478394459
+
+Package: libpam-modules
+Architecture: armhf
+Version: 1.5.3-5ubuntu5
+Multi-Arch: same
+Priority: required
+Section: admin
+Source: pam
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Sam Hartman <hartmans@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 713
+Provides: libpam-mkhomedir, libpam-motd, libpam-umask
+Pre-Depends: libaudit1 (>= 1:2.2.1), libc6 (>= 2.38), libcrypt1 (>= 1:4.3.0), libpam0g (>= 1.4.1), libselinux1 (>= 3.1~), libsystemd0, debconf (>= 0.5) | debconf-2.0, libpam-modules-bin (= 1.5.3-5ubuntu5)
+Conflicts: libpam-mkhomedir, libpam-motd, libpam-umask
+Replaces: libpam-umask, libpam0g-util
+Filename: pool/main/p/pam/libpam-modules_1.5.3-5ubuntu5_armhf.deb
+Size: 260364
+MD5sum: 654b9a57912693b48dac2110967b4f78
+SHA1: 012604d2b8d6a013ccf3f045efde3b1c62c4ef09
+SHA256: 51949178deb0fa8cc4469e298f976c2652f3a961b9755f3b44eac263d4e8b70c
+SHA512: 4c5e3b8c3de2d1e8efaa415f28e27643b9e440e58ba8c02766761481255e3634dc3a04e5d8ddf7b4229366dd87150d1ded6a6fda575a68779cabc8d97be19cf6
+Homepage: http://www.linux-pam.org/
+Description: Pluggable Authentication Modules for PAM
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 234b9429528430ead853cc8bbe97ffb4
+
+Package: libpam-modules-bin
+Architecture: armhf
+Version: 1.5.3-5ubuntu5
+Multi-Arch: foreign
+Priority: required
+Section: admin
+Source: pam
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Sam Hartman <hartmans@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 209
+Depends: libaudit1 (>= 1:2.2.1), libc6 (>= 2.38), libcrypt1 (>= 1:4.3.0), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~), libsystemd0 (>= 254)
+Replaces: libpam-modules (<< 1.5.2-5~)
+Filename: pool/main/p/pam/libpam-modules-bin_1.5.3-5ubuntu5_armhf.deb
+Size: 47028
+MD5sum: 4fa694bdbc7621ba220f5ecf111d5008
+SHA1: 963be2d1d87bc426f0be18541b93c7c1f503f561
+SHA256: dea3fdcfb5a7d54297a2a4eb0f2d185f9be6eb45e6333c6ee8c2cbfe48c02da9
+SHA512: 8388a9dc74d1cd1a70704c989c6077f86801ee3ae81c8c2aa1811e47f65a037c1ceefc50a8f2091cd3b0d05235c543685ecfc5b8faf6f58e90c19e42f022fcc6
+Homepage: http://www.linux-pam.org/
+Description: Pluggable Authentication Modules for PAM - helper binaries
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 25d278fc7450d5202a9a137f71302e58
+
+Package: libpam-runtime
+Architecture: all
+Version: 1.5.3-5ubuntu5
+Multi-Arch: foreign
+Priority: required
+Section: admin
+Source: pam
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Sam Hartman <hartmans@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 276
+Depends: debconf (>= 0.5) | debconf-2.0, debconf (>= 1.5.19) | cdebconf, libpam-modules (>= 1.0.1-6)
+Conflicts: libpam0g-util
+Replaces: libpam0g-dev, libpam0g-util
+Filename: pool/main/p/pam/libpam-runtime_1.5.3-5ubuntu5_all.deb
+Size: 40760
+MD5sum: 83b57ecb00bfe07a445e45523d416b4a
+SHA1: 8e86a72772e379bc21fab978510a9a71c6e2e79b
+SHA256: 0111844c4fbd18edf18aa4613949343fb15a3d85d74c7292993ca2f91724da5b
+SHA512: 66afc37af306024da18db697296de679eb795d030baf90c1ae763cd2e29138b8ea69c783d67875a6cd7576a8718999a8f4828e21c7605041d8fdbd52cdc53563
+Homepage: http://www.linux-pam.org/
+Description: Runtime support for the PAM library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: bc15ddbf92ee7965a8588141c54bb5a1
+
+Package: libpam0g
+Architecture: armhf
+Version: 1.5.3-5ubuntu5
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: pam
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Sam Hartman <hartmans@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 161
+Depends: libaudit1 (>= 1:2.2.1), libc6 (>= 2.34), debconf (>= 0.5) | debconf-2.0
+Suggests: libpam-doc
+Breaks: libpam0t64 (<< 1.5.3-5)
+Replaces: libpam0g-util, libpam0t64 (<< 1.5.3-5)
+Filename: pool/main/p/pam/libpam0g_1.5.3-5ubuntu5_armhf.deb
+Size: 62126
+MD5sum: 1287357b0481cadd75e8bebdcbdda765
+SHA1: 252aa35dbd0e5600b145353da50caeb20e6e9ed0
+SHA256: 7c67dc0d3ab0441dc0285cb16e2e6f51da01de53100b6a413c4d80ba72b9a278
+SHA512: 0fe395d2d35083fb692c300d643482622b1bfe58e6f601a9f9cb5d97eeee26ce00b19db1a09ac558c161e7f30536c342240e2b3bd2aed7f192e803e8aa86a7a5
+Homepage: http://www.linux-pam.org/
+Description: Pluggable Authentication Modules library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: af00a40029e1e1d2ad04c042c3b18095
+
+Package: libpcre2-8-0
+Architecture: armhf
+Version: 10.42-4ubuntu2
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: pcre2
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Matthew Vernon <matthew@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 450
+Depends: libc6 (>= 2.34)
+Filename: pool/main/p/pcre2/libpcre2-8-0_10.42-4ubuntu2_armhf.deb
+Size: 197630
+MD5sum: a8923add3690261247fc3287b1a319a0
+SHA1: d128709b250c9ab3b833d67141fd63d95d0e5b79
+SHA256: d3f60cfd79e35e8d46ec9a1c6ce27ddc8abaed3b5fa352ad8c32e2bd010d94a0
+SHA512: 9a957aa72d9eab1e6a937f495c1274288c0ce79341e0135a6162e135ea08354750ef4a546b8e5990930b47bcca0e25279fb37777232851f3867f612b4e028822
+Homepage: https://pcre.org/
+Description: New Perl Compatible Regular Expression Library- 8 bit runtime files
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: c7a3d45ed09bfb032aada6998b70c4e1
+
+Package: libproc2-0
+Architecture: armhf
+Version: 2:4.0.4-4ubuntu3
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: procps
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Craig Small <csmall@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 134
+Depends: libc6 (>= 2.38), libsystemd0 (>= 209)
+Replaces: procps (<< 1:3.3.2-1)
+Filename: pool/main/p/procps/libproc2-0_4.0.4-4ubuntu3_armhf.deb
+Size: 48970
+MD5sum: 6b4bc7620ebd2ad95f4ae1a76484a958
+SHA1: 16ce8268eaefb94fe5c9c9da7f78637bd1929d7c
+SHA256: 522d06209c8fb6170141af853a1bd2fb269ba37c332ab35f1579653453e47dd8
+SHA512: 1a9988c215af32055772bad375e8b5e1163c8350d764f141318f0dedd27507024f119048ad98917eeefdef2d685e26f28ffb128e23977bc5bb9f769939c183cc
+Homepage: https://gitlab.com/procps-ng/procps
+Description: library for accessing process information from /proc
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: ec32c9801e27f2d28cc3c9ffc3567539
+
+Package: libpsl5t64
+Architecture: armhf
+Version: 0.21.2-1.1build1
+Multi-Arch: same
+Priority: standard
+Section: libs
+Source: libpsl
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Tim Rühsen <tim.ruehsen@gmx.de>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 87
+Depends: libidn2-0 (>= 0.16), libc6 (>= 2.34), libunistring5 (>= 1.1)
+Recommends: publicsuffix (>= 20150507)
+Breaks: libpsl5 (<< 0.21.2-1.1build1)
+Replaces: libpsl5
+Filename: pool/main/libp/libpsl/libpsl5t64_0.21.2-1.1build1_armhf.deb
+Size: 55750
+MD5sum: 09f1798dff562ad8ef496247f7ba4414
+SHA1: a11f32cabe55f76fe77592d983743b4004941ad7
+SHA256: 9ed577a6db417284c845dbf5c1d41b3cd2ece8589e588f16a613833ea3636dbd
+SHA512: d644c7e483c107fb069e9ea3771f2146665ea79d65cd34e9a18eb89d0afbde246981dd470b56377bdfb8d5139e8531c678987e188f1b877209cdfb8292748ec5
+Homepage: https://github.com/rockdaboot/libpsl
+Description: Library for Public Suffix List (shared libraries)
+Task: cloud-minimal, standard, server-minimal, ubuntu-wsl
+Description-md5: 737acdacc0f014d042db24cf175d47b8
+
+Package: libseccomp2
+Architecture: armhf
+Version: 2.5.5-1ubuntu3
+Multi-Arch: same
+Priority: important
+Build-Essential: yes
+Section: libs
+Source: libseccomp
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Kees Cook <kees@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 122
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libs/libseccomp/libseccomp2_2.5.5-1ubuntu3_armhf.deb
+Size: 49488
+MD5sum: d187705344d9396d184b7bf9aabb30e0
+SHA1: 9cf591c06a7f65ba7892560a4025b501d9ff08c0
+SHA256: 39d3f9908c81ca2697abae9894b5ecdce82c18eec091d5c86444cd1a3d624f89
+SHA512: a176afff049a9d7f40efcf21f3d2debe474cbeebb002def9398cc498bc897d4781018d2d63015e7bceab242845b4a50487ae284612fbf03c51cb442cfb4a5b86
+Homepage: https://github.com/seccomp/libseccomp
+Description: high level interface to Linux seccomp filter
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 7ee97a8161e83bfebc75870eb92bde51
+
+Package: libselinux1
+Architecture: armhf
+Version: 3.5-2ubuntu2
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: libselinux
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 139
+Depends: libc6 (>= 2.38), libpcre2-8-0 (>= 10.22)
+Filename: pool/main/libs/libselinux/libselinux1_3.5-2ubuntu2_armhf.deb
+Size: 70898
+MD5sum: c71b14ac5d583a60e5d47baa21bcc9ff
+SHA1: ab3b1371174c63f43373dcad7666e24f8412493a
+SHA256: 747f73d017e766083080af07c378f1a05ecd3f6646f1c8b03a62666796a43223
+SHA512: 1e16b5c142d972672c560446afdaee872fd149a0d800546fc33be48ee9e589ffcd2151b60e8ffb2a1f0b777d1268f49e9b91098e805f0bfb39c951650bd673ed
+Homepage: https://selinuxproject.org
+Description: SELinux runtime shared libraries
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 90f6e1cb06c527bc3fc11ec6f969c59c
+
+Package: libsemanage-common
+Architecture: all
+Version: 3.5-1build5
+Multi-Arch: foreign
+Priority: required
+Section: libs
+Source: libsemanage
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 26
+Filename: pool/main/libs/libsemanage/libsemanage-common_3.5-1build5_all.deb
+Size: 10144
+MD5sum: 0cab8150a59cde6fce9ae9f7e1cd5865
+SHA1: e3855259e36f59d17f96ee33d229347d5d945c76
+SHA256: e10cd93f0b6941566de04b860b723df57ca3fe4a9255a73b2be0d1dc7df2850e
+SHA512: 351f325c13358497aa1e9821c177978c04055e711a99ddd4b76ebfb4f796dfc4c86f3dfc2d28608bcb6d3dad678fe9cac1d446bcbdb1916ca4672666b74c36fb
+Homepage: https://selinuxproject.org
+Description: Common files for SELinux policy management libraries
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: c7a0a093650c85e838f42492add9b46b
+
+Package: libsemanage2
+Architecture: armhf
+Version: 3.5-1build5
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: libsemanage
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 198
+Depends: libsemanage-common (>= 3.5-1build5), libaudit1 (>= 1:2.2.1), libbz2-1.0, libc6 (>= 2.38), libselinux1 (>= 3.5), libsepol2 (>= 3.5)
+Filename: pool/main/libs/libsemanage/libsemanage2_3.5-1build5_armhf.deb
+Size: 84524
+MD5sum: 1e9171f7b8541678d8a9c6ba30250287
+SHA1: 9f5de2b7a107fe1b44b8151a9fec56d9f9e8f9eb
+SHA256: ba9d4d495b702acf818feb4ade6e0967d8a02d6cd383c3d831b76a8c01043356
+SHA512: cfd158ff1798df63e5fcf2e158c6a685eaf23f276a71f8baa6dea0a10e382374d823fcdfab45d5a21caa43be83edcfc414da95f48cc9d2a254d8271c370bbf79
+Homepage: https://selinuxproject.org
+Description: SELinux policy management library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 8998b538051f37f69c5f1bf9a005fa56
+
+Package: libsepol2
+Architecture: armhf
+Version: 3.5-2build1
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: libsepol
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 494
+Depends: libc6 (>= 2.38)
+Filename: pool/main/libs/libsepol/libsepol2_3.5-2build1_armhf.deb
+Size: 263032
+MD5sum: 53e2f87667a4cc7fb73fa6b6c369e76a
+SHA1: d8b69c878b1359afb148dc86e5f463f720b7823a
+SHA256: 3f5d9d5d373b1837a2d7ec7b701ea40609df41fa43bb97c4f6580bd54984c8ae
+SHA512: a4c524d4487ca95d6387767df2b4a1e0a9301c96e242dc492f0c6aca00353b31da56e2c495c46d6b180dcf03459136decbccbda6ef0227b50afe22c510cf9078
+Homepage: https://selinuxproject.org
+Description: SELinux library for manipulating binary security policies
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: d569fae7efa3328b3d40879b104d9a63
+
+Package: libsmartcols1
+Architecture: armhf
+Version: 2.39.3-9ubuntu6
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: util-linux
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: util-linux packagers <util-linux@packages.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 218
+Depends: libc6 (>= 2.38)
+Filename: pool/main/u/util-linux/libsmartcols1_2.39.3-9ubuntu6_armhf.deb
+Size: 117298
+MD5sum: 573f1d441f5ed115753d9369c8cfa99f
+SHA1: 353d1947bb98b00635589cecdead10628639fb7c
+SHA256: ebb8e855eb7bfa89ecdeb732febd9341182da75f7c2624aaa053f45920ac43e7
+SHA512: fbac992330aa9154549504a0e647a2005f22a624474586100c0cdbdd0accb61932b7cab65301e989785212c072f60212f1a721e6c52681dc4cd7d9241ba9cd3a
+Homepage: https://www.kernel.org/pub/linux/utils/util-linux/
+Description: smart column output alignment library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: d5382f0223188fc45ed69f879488c198
+
+Package: libss2
+Architecture: armhf
+Version: 1.47.0-2.4~exp1ubuntu4
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: e2fsprogs
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Theodore Y. Ts'o <tytso@mit.edu>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 56
+Provides: libss2t64 (= 1.47.0-2.4~exp1ubuntu4)
+Depends: libcom-err2, libc6 (>= 2.34)
+Breaks: libss2t64 (<< 1.47.0-2.4~exp1)
+Replaces: e2fsprogs (<< 1.34-1), libss2t64
+Filename: pool/main/e/e2fsprogs/libss2_1.47.0-2.4~exp1ubuntu4_armhf.deb
+Size: 14690
+MD5sum: 0d80cedf8d13ffa7af9b5e516a42924f
+SHA1: 03beff1e526283dd8d694bdf0b7eb7519b029eeb
+SHA256: ad8a3d0779e13445794dc1dd6c5ae722f3805bafea723ac8f145efb14ecfcc44
+SHA512: 46e94500d53f333f4b91e053e28e9615da6a436bc654f1ab31c79261736dcb7b63468f73c66b6be2d29fb3775707a9c359fdb8ba14972287c366053616786147
+Homepage: http://e2fsprogs.sourceforge.net
+Description: command-line interface parsing library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: d3d9f89af5755a413e24d2dc0cb7df81
+
+Package: libssl3t64
+Architecture: armhf
+Version: 3.0.13-0ubuntu3
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: openssl
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian OpenSSL Team <pkg-openssl-devel@alioth-lists.debian.net>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 3564
+Depends: libc6 (>= 2.38)
+Breaks: libssl3 (<< 3.0.13-0ubuntu3)
+Replaces: libssl3
+Filename: pool/main/o/openssl/libssl3t64_3.0.13-0ubuntu3_armhf.deb
+Size: 1558304
+MD5sum: c811f98fe14cf879823569b95e4c7816
+SHA1: 252f70e46d9bac9c038eb8ab3c5e51ff03c3b22c
+SHA256: 2fd586f776e78de2a5ca3be78785eae7651ea7552a9851213eed6c8878ddbf5c
+SHA512: 65c492c9e36587704e061a5f3602cf86fb8087963ed1a530494aefcf24aa7a1f38622bd3b5853953dad2346d134faeb03c220c62d1781ece0e8284b3573c8571
+Homepage: https://www.openssl.org/
+Description: Secure Sockets Layer toolkit - shared libraries
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 88547c6206c7fbc4fcc7d09ce100d210
+
+Package: libstdc++6
+Architecture: armhf
+Version: 14-20240412-0ubuntu1
+Multi-Arch: same
+Priority: important
+Build-Essential: yes
+Section: libs
+Source: gcc-14
+Origin: Ubuntu
+Maintainer: Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 2292
+Depends: gcc-14-base (= 14-20240412-0ubuntu1), libc6 (>= 2.38), libgcc-s1 (>= 3.5)
+Conflicts: scim (<< 1.4.2-1)
+Breaks: gcc-4.3 (<< 4.3.6-1), gcc-4.4 (<< 4.4.6-4), gcc-4.5 (<< 4.5.3-2)
+Replaces: libstdc++6-14-dbg (<< 4.9.0-3)
+Filename: pool/main/g/gcc-14/libstdc++6_14-20240412-0ubuntu1_armhf.deb
+Size: 713666
+MD5sum: 4eca6cfd2bcfd133bffe74a211fed57e
+SHA1: e2c79a66e80505e1462b9f0ab38fabc2f9fae479
+SHA256: 53d190987f4a9ba5877167c7accacebe2f6ce0742a19fd23b20e88af49ee92b9
+SHA512: 4c603f356f9dbc7f584c0e18a216fb6f261cce4790ed05dc8dd8b2c5527cf56a337886e94003d617ae7e7f43117001cbcdc7a62d8c6dd0cb3579872850429124
+Homepage: http://gcc.gnu.org/
+Description: GNU Standard C++ Library v3
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 724ab84919e0e220afb960e36463914d
+
+Package: libsystemd-shared
+Architecture: armhf
+Version: 255.4-1ubuntu8
+Multi-Arch: same
+Priority: important
+Section: libs
+Source: systemd
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 4094
+Depends: libacl1 (>= 2.2.23), libapparmor1 (>= 2.13), libaudit1 (>= 1:2.2.1), libblkid1 (>= 2.30.2), libc6 (>= 2.39), libcap2 (>= 1:2.10), libcrypt1 (>= 1:4.4.0), libgcrypt20 (>= 1.10.0), libkmod2 (>= 15), liblz4-1 (>= 0.0~r130), liblzma5 (>= 5.1.1alpha+20120614), libmount1 (>= 2.30), libpam0g (>= 0.99.7.1), libseccomp2 (>= 2.4.1), libselinux1 (>= 3.1~), libssl3t64 (>= 3.0.0), libzstd1 (>= 1.5.5)
+Filename: pool/main/s/systemd/libsystemd-shared_255.4-1ubuntu8_armhf.deb
+Size: 2010172
+MD5sum: 4568df04650a8efe3de617e9f7f1f4c0
+SHA1: d999e351931660e4591a35322ee8c53083343352
+SHA256: 5ff8415cbb52201e8e9cb74b07adcb0e470e4c4612dc9ed1b974674106b6ab97
+SHA512: be99e5132ffc604bea522b24902f1377c49ec85f6a1d7f3855711dea9a4f8d6d89955b0c86a2b381f399ce1b362ccfe1dc3c12e386ad2614a266f7fd6c32a403
+Homepage: https://www.freedesktop.org/wiki/Software/systemd
+Description: systemd shared private library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 96ee33bdb47b225b7cbe0eccdc682e81
+
+Package: libsystemd0
+Architecture: armhf
+Version: 255.4-1ubuntu8
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: systemd
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 719
+Depends: libc6 (>= 2.38), libcap2 (>= 1:2.10), libgcrypt20 (>= 1.10.0), liblz4-1 (>= 0.0~r122), liblzma5 (>= 5.1.1alpha+20120614), libzstd1 (>= 1.5.5)
+Filename: pool/main/s/systemd/libsystemd0_255.4-1ubuntu8_armhf.deb
+Size: 410496
+MD5sum: 72ee73967c159c9c1b3e155a799260ca
+SHA1: 3c47bb988758f5c12b0f6f642b905ff66da4e784
+SHA256: 16c757db214c0fb60a3e9132d49de332f73a1d7b00da1ab7568ed586c9c069e9
+SHA512: ab16577d0ea986f1899c38bb1a0e9e1c3312e7b94d821ea0b52e69b81dca7cb397ff3b4e7480b56e63dd3656f5f3f85911dceba22c8a692c81d4c7628010839d
+Homepage: https://www.freedesktop.org/wiki/Software/systemd
+Description: systemd utility library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 9afc42993cf4bce87281097b6b9586c9
+
+Package: libtasn1-6
+Architecture: armhf
+Version: 4.19.0-3build1
+Multi-Arch: same
+Priority: important
+Build-Essential: yes
+Section: libs
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian GnuTLS Maintainers <pkg-gnutls-maint@lists.alioth.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 84
+Depends: libc6 (>= 2.38)
+Filename: pool/main/libt/libtasn1-6/libtasn1-6_4.19.0-3build1_armhf.deb
+Size: 37184
+MD5sum: ba68a7dce67ab3080d801a669f7d46c9
+SHA1: 595f2943b946a7d055c64bf9adc589e5a97fc0c0
+SHA256: 8a19fdac1cd60fbaf3d76ea9aa923acbfe76ec2ed2c37013b04488645143b62f
+SHA512: 9d23eb9534cc0fe316d3ec772cf34562248637950c1eb743d0786ec3e84286048b5c3608da0acb725b03abc8c4e847d5ce11722cf2a7332ae0e5f4fb241ac6e2
+Homepage: https://www.gnu.org/software/libtasn1/
+Description: Manage ASN.1 structures (runtime)
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 535058cbce5722d1c5d399c0854dd71f
+
+Package: libtinfo6
+Architecture: armhf
+Version: 6.4+20240113-1ubuntu2
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: ncurses
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Ncurses Maintainers <ncurses@packages.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 454
+Depends: libc6 (>= 2.34)
+Breaks: tmux (<< 3.3a-4)
+Filename: pool/main/n/ncurses/libtinfo6_6.4+20240113-1ubuntu2_armhf.deb
+Size: 90778
+MD5sum: 7ec593b78aa013b5072d142cdb6ac0c4
+SHA1: 3691d355ec33e7676817e723320016ed1cc826a5
+SHA256: 67af06075c1715fe0b6962bbfeb77ac23c2b1d29f2fe04f688c57edf623b6bf6
+SHA512: 1a22502eadc05522ef0b630edce47c1f5514dd084de4d47dc75258c418ef90061fd48fb8bdaeb0a367040350bfba1abe7dce32920b9d7a30ad08d7a90930c25e
+Homepage: https://invisible-island.net/ncurses/
+Description: shared low-level terminfo library for terminal handling
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: f681846d99e5156a0882bb53c35d3244
+
+Package: libudev1
+Architecture: armhf
+Version: 255.4-1ubuntu8
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: systemd
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 245
+Depends: libc6 (>= 2.38), libcap2 (>= 1:2.10)
+Filename: pool/main/s/systemd/libudev1_255.4-1ubuntu8_armhf.deb
+Size: 166544
+MD5sum: eb72bac13d05de8320dadec8e91efe9a
+SHA1: bb5c89893c30eefb2fa673a293a64b6da831843a
+SHA256: 968b1c12962217115d380e061f5ac0bdf58ed527af3f46a39c71a4d12d194979
+SHA512: 44114c5e2065e5820e9354409af2e32f7256855fef9e99d5373a5cc4cf0b83e1a0f84db6adfc89cba762dec05b63373b8d51f72f54df24b0022ac41e9dbe5637
+Homepage: https://www.freedesktop.org/wiki/Software/systemd
+Description: libudev shared library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: ee41de00cbb160aaa4ae2b193df34f91
+
+Package: libunistring5
+Architecture: armhf
+Version: 1.1-2build1
+Multi-Arch: same
+Priority: important
+Build-Essential: yes
+Section: libs
+Source: libunistring
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Jörg Frings-Fürst <debian@jff.email>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 1604
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libu/libunistring/libunistring5_1.1-2build1_armhf.deb
+Size: 512696
+MD5sum: 49b1f21c01f6584674701902e2898ae7
+SHA1: 7b0cbef94ab39a5901879b0f3c5f28bf17228732
+SHA256: 69809eac19a0b176866c3d8290ffb6f1fe63af5c94a8d932ccb70e7b43dda5fa
+SHA512: 1f23e4c4d2dc7f72ec77b48e15cbe3fb8287ce3229db3d301643b81dca874e5939eb6b4dc1ae6511eda71270b03af05abe14085e719a06fab6c1673a5dae58dd
+Homepage: https://www.gnu.org/software/libunistring/
+Description: Unicode string library for C
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: b202dbec3da512fe5ff554ac46cd2451
+
+Package: libuuid1
+Architecture: armhf
+Version: 2.39.3-9ubuntu6
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: util-linux
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: util-linux packagers <util-linux@packages.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 71
+Depends: libc6 (>= 2.38)
+Recommends: uuid-runtime
+Breaks: libuuid1t64 (<< 2.39.3-9ubuntu6)
+Replaces: libuuid1t64
+Filename: pool/main/u/util-linux/libuuid1_2.39.3-9ubuntu6_armhf.deb
+Size: 34678
+MD5sum: 2d213d9d78c51912a95465d5889dd3b3
+SHA1: 363b6975af5ecfb08a5110a224ad551727e5a205
+SHA256: 6802692c80e81878e9574f6817b9c17fba08f7414705733ecc2fb6ca2957ca88
+SHA512: ba05d2e09f7eb91b699358be602f393fedf26987707c9334fdfc42fbc7014485077b0465aed14ee9e3b6ea4779a427ccca1f10dd921a633a55f1a46e057ce079
+Homepage: https://www.kernel.org/pub/linux/utils/util-linux/
+Description: Universally Unique ID library
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: f31dd3d34d42a99fedd60c9fb7d79469
+
+Package: libxxhash0
+Architecture: armhf
+Version: 0.8.2-2build1
+Multi-Arch: same
+Priority: important
+Build-Essential: yes
+Section: libs
+Source: xxhash
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Josue Ortega <josue@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 69
+Depends: libc6 (>= 2.4)
+Filename: pool/main/x/xxhash/libxxhash0_0.8.2-2build1_armhf.deb
+Size: 31464
+MD5sum: ac3080c00cce37d47062772c8ce7ea6b
+SHA1: bcae3ccebdbe8f37333536efafc7ae7bb88f4fcb
+SHA256: 506a330dc0f2ec5794649050b454bcc93d76e048bf4d6344f48a6acd9a66b10e
+SHA512: d2df908a7806b949a2f30c4fe55364a74887b60b8e4878ee5f42e4409dd46cf4250a95af552770852b1d48030f0fc6698990737398146553652a6741b99e2ef2
+Homepage: https://cyan4973.github.io/xxHash
+Description: shared library for xxhash
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 6bd5146e7d8c018b3155cacf897b1233
+
+Package: libzstd1
+Architecture: armhf
+Version: 1.5.5+dfsg2-2build1
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: libzstd
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: RPM packaging team <team+pkg-rpm@tracker.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 492
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libz/libzstd/libzstd1_1.5.5+dfsg2-2build1_armhf.deb
+Size: 264900
+MD5sum: 88c96575d01fe4aa6589de0872cf09d0
+SHA1: 477aaeaa47ac0e63c03dbc3311cd596a9aed7a57
+SHA256: bce762ed8f6e870f8b34d69e7ece067124ebb291220ed051acb1ff09c668e7da
+SHA512: e7ecb76db27a93640f787bd07fccac0e619a9abfd0f7467c92fe0557c4a1cb7e4795fcf03b57c8e4bb3c3b220f1c362cd282337d98f4c9f944ab357ba5eb3b19
+Homepage: https://github.com/facebook/zstd
+Description: fast lossless compression algorithm
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 5529781042229a3d4fc1e69daa94d736
+
+Package: login
+Architecture: armhf
+Version: 1:4.13+dfsg1-4ubuntu3
+Multi-Arch: foreign
+Priority: required
+Essential: yes
+Section: admin
+Source: shadow
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Shadow package maintainers <pkg-shadow-devel@lists.alioth.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 832
+Pre-Depends: libaudit1 (>= 1:2.2.1), libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libpam0g (>= 0.99.7.1), libpam-runtime, libpam-modules
+Conflicts: python-4suite (<< 0.99cvs20060405-1)
+Filename: pool/main/s/shadow/login_4.13+dfsg1-4ubuntu3_armhf.deb
+Size: 199944
+MD5sum: a3a1f7b59baf80cc54782e753a5db823
+SHA1: d75237d774ffa6aad6f4d7f3dfe787f0833e1bf5
+SHA256: 1366108e412acf46086732a66175a0ca0d9b245f279a1423d40156644a92e4a3
+SHA512: 4c454ee9aec895923c6ec9093c051f8df20096345a6b8b02bfff6640e3e04dd6360525f8ceb3e19a0470132b458e16e0344796448217344163f4ff67af2c255c
+Homepage: https://github.com/shadow-maint/shadow
+Description: system login tools
+Task: minimal
+Description-md5: d0499c2dea8faa45484daa5ced2d38b5
+
+Package: logsave
+Architecture: armhf
+Version: 1.47.0-2.4~exp1ubuntu4
+Multi-Arch: foreign
+Priority: required
+Section: admin
+Source: e2fsprogs
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Theodore Y. Ts'o <tytso@mit.edu>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 46
+Depends: libc6 (>= 2.34)
+Breaks: e2fsprogs (<< 1.45.3-1)
+Replaces: e2fsprogs (<< 1.45.3-1)
+Filename: pool/main/e/e2fsprogs/logsave_1.47.0-2.4~exp1ubuntu4_armhf.deb
+Size: 21966
+MD5sum: ef1783b476e50ab2a4abdade035530e4
+SHA1: df9413b5de310f856baf9ba159edb9f30ff58d99
+SHA256: 14c2b9c7edf11d76eb0f03d5261eea3461fbe36b3cd23291350dcce48f408492
+SHA512: 533a30819877c7b1f376cbcc490bba5c074c5eadcb6e18f8c2744780728c6a108ff6908b68903e3a962a9636c04318d0c3229fb9c7092a29e1d912c5b5511d90
+Homepage: http://e2fsprogs.sourceforge.net
+Description: save the output of a command in a log file
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 423ff285c4e5f41ac959b0fda6f812fe
+
+Package: mawk
+Architecture: armhf
+Version: 1.3.4.20240123-1build1
+Multi-Arch: foreign
+Priority: required
+Section: utils
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Boyuan Yang <byang@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 212
+Provides: awk
+Depends: libc6 (>= 2.38)
+Filename: pool/main/m/mawk/mawk_1.3.4.20240123-1build1_armhf.deb
+Size: 115264
+MD5sum: d3ed33acd7f7d5ac7a178a39f24503c8
+SHA1: d350a97068877a48e98d9e8a298f90c287a666c9
+SHA256: 0b14e0c5e9513b6f4498ec54db3499a15e7b6b8e1d687d86255c874690a8ba19
+SHA512: 081684c3f1a9b612d146bbe6feaa3d2d6f6a7ef513e595c22460b6d5aa311592de349d66a39d97bc9ac7dfb32c3f7a0e5d68defa70ee7c08b7cabf0c3c581455
+Homepage: https://invisible-island.net/mawk/
+Description: Pattern scanning and text processing language
+Task: minimal
+Description-md5: 05965bfcd1a2333e963d9f1945d161fc
+
+Package: mount
+Architecture: armhf
+Version: 2.39.3-9ubuntu6
+Multi-Arch: foreign
+Priority: required
+Section: admin
+Source: util-linux
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: util-linux packagers <util-linux@packages.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 315
+Pre-Depends: libblkid1 (>= 2.17.2), libc6 (>= 2.38), libmount1 (>= 2.39.1), libselinux1 (>= 3.1~), libsmartcols1 (>= 2.33)
+Suggests: nfs-common
+Filename: pool/main/u/util-linux/mount_2.39.3-9ubuntu6_armhf.deb
+Size: 133400
+MD5sum: 26c28065ca103cd5eaaa69f35912f426
+SHA1: e55a138c6d37df50674f77d87b6130c21f1b3c93
+SHA256: 1079153305d8019a9591de524ef533ac2bba73a55147fe9fecd1bf9136bf2a27
+SHA512: d4c9863e531ded26cae14508ab8792a8dc33ba33c7df1a196a209c73add6c1fe1f70bf18dff0078539081e4b05ed98b27e61c8a3591b87471f51ab7ede110056
+Homepage: https://www.kernel.org/pub/linux/utils/util-linux/
+Description: tools for mounting and manipulating filesystems
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 90e187380786a435bb9c85b37afa2c5f
+
+Package: ncurses-base
+Architecture: all
+Version: 6.4+20240113-1ubuntu2
+Multi-Arch: foreign
+Priority: required
+Essential: yes
+Section: utils
+Source: ncurses
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Ncurses Maintainers <ncurses@packages.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 384
+Provides: ncurses-runtime
+Breaks: cryptsetup-initramfs (<< 2:2.6.1), ncurses-term (<< 6.4+20230625), neovim (<< 0.6.0), vim-common (<< 2:9.0.1000-2)
+Replaces: ncurses-term (<< 6.4+20230603)
+Filename: pool/main/n/ncurses/ncurses-base_6.4+20240113-1ubuntu2_all.deb
+Size: 25516
+MD5sum: 43aad7adbdfae2cabb3d5803497269e3
+SHA1: e9d717735e579f197612d88cc921bce7134e5cfa
+SHA256: 56dbac135d58e580c2c9e33d5fd7c215b48091a54e1d9fa3d41f538f4acbac5f
+SHA512: 9dc16bdd673ac786f76d6bdb167f94e6005f88f9291b77c4969a968484c8da5f69c3c0f23019bad7057c21e9f8f6dcf0b0b7e11eafd78fb4fe7250f5e9bfae4e
+Homepage: https://invisible-island.net/ncurses/
+Description: basic terminal type definitions
+Task: minimal
+Description-md5: 2cbef17322c0de7f007682de54ca0d4a
+
+Package: ncurses-bin
+Architecture: armhf
+Version: 6.4+20240113-1ubuntu2
+Multi-Arch: foreign
+Priority: required
+Essential: yes
+Section: utils
+Source: ncurses
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Ncurses Maintainers <ncurses@packages.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 552
+Pre-Depends: libc6 (>= 2.34), libtinfo6 (>= 6.4+20230603)
+Filename: pool/main/n/ncurses/ncurses-bin_6.4+20240113-1ubuntu2_armhf.deb
+Size: 177664
+MD5sum: 1193f20626910ca13f9e713e9a1c7ebe
+SHA1: 0b9361a114f3662a0bcb59def3fd0976a6992f20
+SHA256: 6fa3a42b52acc051e88ff9b33e50b08d0125ba3d29ac30b3739f72830ee565fb
+SHA512: cfcc063aeeb20bf9a93d9beee824d1dbae663337c961db0b10aa7bbb2ed7dbb3d7733298f4fb9b05a25791b7c6d9cba7f4d3837c3e80c325d7db7c146b7113bc
+Homepage: https://invisible-island.net/ncurses/
+Description: terminal-related programs and man pages
+Task: minimal
+Description-md5: 682ee2624c08c54a53ecaefd778a4d86
+
+Package: openssl
+Architecture: armhf
+Version: 3.0.13-0ubuntu3
+Multi-Arch: foreign
+Priority: important
+Section: utils
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian OpenSSL Team <pkg-openssl-devel@alioth-lists.debian.net>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 1546
+Depends: libc6 (>= 2.34), libssl3t64 (>= 3.0.9)
+Suggests: ca-certificates
+Filename: pool/main/o/openssl/openssl_3.0.13-0ubuntu3_armhf.deb
+Size: 973860
+MD5sum: 21b188bce30eec55bdcd6caf6fb35234
+SHA1: 5d946d40a62c942730a92daa2bdafd414f822bba
+SHA256: a90e12c8ad6ee5a781394ce1ade546a994015b68bdaa7652bf671c1b6ebd755a
+SHA512: ccd488b28891a6b6502fd958979e686f3ece182ff3665be661591b1e9c5c69a09e9b0eca8d1586de3938aa5df570591640e8add6c7f896cbd7e7cdc334a5fa71
+Homepage: https://www.openssl.org/
+Description: Secure Sockets Layer toolkit - cryptographic utility
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 9b6de2bb6e1d9016aeb0f00bcf6617bd
+
+Package: passwd
+Architecture: armhf
+Version: 1:4.13+dfsg1-4ubuntu3
+Multi-Arch: foreign
+Priority: required
+Section: admin
+Source: shadow
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Shadow package maintainers <pkg-shadow-devel@lists.alioth.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 1993
+Depends: libaudit1 (>= 1:2.2.1), libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~), libsemanage2 (>= 2.0.32), libpam-modules
+Recommends: sensible-utils
+Filename: pool/main/s/shadow/passwd_4.13+dfsg1-4ubuntu3_armhf.deb
+Size: 816874
+MD5sum: 63216cafe6f587684e6259acce2a6577
+SHA1: 1e313653014b1a61c168b12ec4ec87ca40500c10
+SHA256: 6a33765e7229b9c358059e710ed50bf0137e23ffe2bde4535f8df40b787d98b0
+SHA512: 87a4bd8df2954a7470c0739bceda57b46ed0356f4e6d942c2101e72163c1b4946286d2ff1013da967faa8e1e540a653fc907f4670fce260541ce8a7311eb460c
+Homepage: https://github.com/shadow-maint/shadow
+Description: change and administer password and group data
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 5bbd70e421ed3367a8299e53bd7afed4
+
+Package: perl-base
+Architecture: armhf
+Version: 5.38.2-3.2build2
+Priority: required
+Essential: yes
+Section: perl
+Source: perl
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Niko Tyni <ntyni@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 6550
+Provides: libfile-path-perl (= 2.18), libfile-temp-perl (= 0.2311), libio-socket-ip-perl (= 0.41), libscalar-list-utils-perl (= 1:1.63), libsocket-perl (= 2.036), libxsloader-perl (= 0.32), perlapi-5.38.2t64
+Pre-Depends: libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), dpkg (>= 1.17.17)
+Suggests: perl, sensible-utils
+Conflicts: defoma (<< 0.11.12), doc-base (<< 0.10.3), mono-gac (<< 2.10.8.1-3), safe-rm (<< 0.8), update-inetd (<< 4.41)
+Breaks: amanda-common (<< 1:3.3.9-2), backuppc (<< 4.4.0-7~), bucardo (<< 5.5.0-1.1), debconf (<< 1.5.61), dh-haskell (<< 0.3), duck (<< 0.14.1), intltool (<< 0.51.0-4), kio-perldoc (<< 20.04.1-1), latexml (<< 0.8.4-2), libdevel-mat-dumper-perl (<< 0.42-3), libencode-arabic-perl (<< 14.2-2), libexception-class-perl (<< 1.42), libfile-path-perl (<< 2.18), libfile-spec-perl (<< 3.8800), libfile-temp-perl (<< 0.2311), libgnupg-interface-perl (<< 1.02-4), libio-socket-ip-perl (<< 0.41), liblexical-failure-perl (<< 0.001000), libmp3-tag-perl (<< 1.13-1.2), libnumber-format-perl (<< 1.76), libsbuild-perl (<< 0.67.0-1), libscalar-list-utils-perl (<< 1:1.63), libsocket-perl (<< 2.036), libxsloader-perl (<< 0.32), mailagent (<< 1:3.1-81-2), perl (<< 5.38.2~), perl-modules (<< 5.38.2~), pod2pdf (<< 0.42-5.1), slic3r (<< 1.2.9+dfsg-6.1), slic3r-prusa (<< 1.37.0+dfsg-1.1), texinfo (<< 6.1.0.dfsg.1-8)
+Replaces: libfile-path-perl (<< 2.18), libfile-temp-perl (<< 0.2311), libio-socket-ip-perl (<< 0.41), libscalar-list-utils-perl (<< 1:1.63), libsocket-perl (<< 2.036), libxsloader-perl (<< 0.32), perl (<< 5.10.1-12), perl-modules (<< 5.20.1-3)
+Filename: pool/main/p/perl/perl-base_5.38.2-3.2build2_armhf.deb
+Size: 1670612
+MD5sum: 4cae81bf3cb3cef967ee788a0d96317f
+SHA1: c654b22089a41796003cc42b4e8cd703651fa06f
+SHA256: c61422d70078ab693e8e75df1a613f2c8e91beb65990e37944920c9d0afb0c6f
+SHA512: 99006451cff8ad3278caed6c2397ef3c31dc6ce1a0d97bba8c6cf2006e417c9fde42c9a335e07a99f85ee8ecd5ce314d95279356429f8ea9201340c1ffefa00c
+Homepage: http://dev.perl.org/perl5/
+Description: minimal Perl system
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: ece2e9985a7181373ff7eca2ef962ca7
+
+Package: procps
+Architecture: armhf
+Version: 2:4.0.4-4ubuntu3
+Multi-Arch: foreign
+Priority: required
+Section: admin
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Craig Small <csmall@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 1604
+Provides: watch
+Depends: libc6 (>= 2.38), libncursesw6 (>= 6), libproc2-0 (>= 2:4.0.4), libsystemd0 (>= 254), libtinfo6 (>= 6), init-system-helpers (>= 1.29~)
+Recommends: psmisc
+Breaks: guymager (<= 0.5.9-1), manpages-de (<< 4.9.1-2), manpages-fr (<< 4.9.1-2), manpages-fr-extra (<< 20151231+nmu1), manpages-pl (<< 1:4.9.1-2), open-vm-tools (<= 2011.12.20-562307-1)
+Replaces: manpages-de (<< 4.9.1-2), manpages-fr (<< 4.9.1-2), manpages-fr-extra (<< 20151231+nmu1), manpages-pl (<< 1:4.9.1-2)
+Filename: pool/main/p/procps/procps_4.0.4-4ubuntu3_armhf.deb
+Size: 700050
+MD5sum: ef2e6aa566a480a89fb9388ca3cc88f5
+SHA1: 61a5087225853180fdd086159cc5c8724dcdc547
+SHA256: 0a8c95b66cd3d7c192983cb38c808cebd89ed1e6342fc43e0266ecf6a420a569
+SHA512: 4c843ad15a93c76f66b6f5869c665bc6bff857919a1e62b951c96fff059b0fbf9b195192bc016eb67af68004adc7d0c9ec78d493f3c02d624b7e38f8b8a7b73d
+Homepage: https://gitlab.com/procps-ng/procps
+Description: /proc file system utilities
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 943f3288c1aaa379fca73a3ff1a35278
+
+Package: sed
+Architecture: armhf
+Version: 4.9-2build1
+Multi-Arch: foreign
+Priority: required
+Essential: yes
+Section: utils
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Clint Adams <clint@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 308
+Pre-Depends: libacl1 (>= 2.2.23), libc6 (>= 2.38), libselinux1 (>= 3.1~)
+Filename: pool/main/s/sed/sed_4.9-2build1_armhf.deb
+Size: 190130
+MD5sum: 1ab5fe1b83ea8ee10b69aa04c5b0795c
+SHA1: 0ff2ae8fc33b9a5946f7a81b125250efd310aaa7
+SHA256: 7377c01bbb55b2109a27c2c47236e77e969860895f76b45b37a86c008e436797
+SHA512: 3aa27b20bc15918e552dcdf7f9eebe234916a0bfdef49c1f8dcbbcd68572fd9040dbcb01768388a515e5e1c393f618db072efdacd8f9abe369e221514b22a5ca
+Homepage: https://www.gnu.org/software/sed/
+Description: GNU stream editor for filtering/transforming text
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 2ed71305ee7a49ce4438c58140980d2f
+
+Package: sensible-utils
+Architecture: all
+Version: 0.0.22
+Multi-Arch: foreign
+Priority: required
+Section: utils
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Anibal Monsalve Salazar <anibal@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 63
+Filename: pool/main/s/sensible-utils/sensible-utils_0.0.22_all.deb
+Size: 22462
+MD5sum: 5fd1ab30010e1cf573df6eff4baa9ead
+SHA1: 69a3a0d3e007aa1b0283a685f9d299d0c1e301bc
+SHA256: 410c29ff82c6916d14e235b511287e67a45cb78d509b19aab48608acdc941254
+SHA512: a2b6bc0846e664e0e0f2e8d3aff5c42bcd2be5bc7e26f06ceeac24ff6eba83d7aa51f34af82ca11c413a740ceef2662f3877c857464a029b1aed20e14114e3ce
+Description: Utilities for sensible alternative selection
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 0cae32d4822230d3085b3b32b05a416c
+
+Package: systemd
+Architecture: armhf
+Version: 255.4-1ubuntu8
+Multi-Arch: foreign
+Priority: important
+Section: admin
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 9424
+Provides: systemd-repart (= 255.4-1ubuntu8), systemd-sysusers (= 255.4-1ubuntu8), systemd-tmpfiles (= 255.4-1ubuntu8)
+Pre-Depends: libblkid1 (>= 2.30.2), libc6 (>= 2.39), libcap2 (>= 1:2.10), libgcrypt20 (>= 1.10.0), liblz4-1 (>= 0.0~r122), liblzma5 (>= 5.1.1alpha+20120614), libmount1 (>= 2.30), libselinux1 (>= 3.1~), libssl3t64 (>= 3.0.0), libzstd1 (>= 1.5.5)
+Depends: libacl1 (>= 2.2.23), libapparmor1 (>= 2.13), libaudit1 (>= 1:2.2.1), libcryptsetup12 (>= 2:2.4), libfdisk1 (>= 2.33), libkmod2 (>= 15), libpam0g (>= 0.99.7.1), libseccomp2 (>= 2.3.1), libsystemd-shared (= 255.4-1ubuntu8), libsystemd0 (= 255.4-1ubuntu8), systemd-dev (>= 255.4-1ubuntu8), mount
+Recommends: default-dbus-system-bus | dbus-system-bus, networkd-dispatcher, systemd-timesyncd | time-daemon, systemd-resolved
+Suggests: systemd-container, systemd-homed, systemd-userdbd, systemd-boot, libfido2-1, libip4tc2, libp11-kit0, libqrencode4, libtss2-esys-3.0.2-0, libtss2-mu-4.0.1-0, libtss2-rc0, libtss2-tcti-device0, polkitd
+Conflicts: consolekit, libpam-ck-connector, opensysusers, systemd-shim
+Breaks: dracut (<< 059-5), less (<< 563), sicherboot (<< 0.1.6), systemd-repart (<< 250.2-3~)
+Replaces: systemd-repart (<< 250.2-3~)
+Filename: pool/main/s/systemd/systemd_255.4-1ubuntu8_armhf.deb
+Size: 3501176
+MD5sum: 8e425dab2f5dd97337128060a1dc3850
+SHA1: 4c13e559f4169ae3285753d0146270136754c51e
+SHA256: 041d7244f053cbe3562b0a1bf57c7551b5e6dd786e7bd8ae1b71ea9f97d99ef2
+SHA512: 292cda7e6d57c527bba5f0e02e5ccb9343e5c46ddf5e624e0ef605d651bf495e339755a223b8e1cdbea4d7aeab92360bc92a27838658744f320b452f490cfdd1
+Homepage: https://www.freedesktop.org/wiki/Software/systemd
+Description: system and service manager
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 2728f00e9cb47f195aa39097a3afbc42
+
+Package: systemd-dev
+Architecture: all
+Version: 255.4-1ubuntu8
+Multi-Arch: foreign
+Priority: important
+Section: devel
+Source: systemd
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 720
+Breaks: systemd (<< 253-2~), systemd-homed (<< 254.1-3~), udev (<< 253-2~)
+Replaces: systemd (<< 253-2~), systemd-homed (<< 254.1-3~), udev (<< 253-2~)
+Filename: pool/main/s/systemd/systemd-dev_255.4-1ubuntu8_all.deb
+Size: 103640
+MD5sum: f020faaaaa93b41cde29ef3af4e03db9
+SHA1: 7b19d9594e66567416b67fcadfbbd92500a731a0
+SHA256: 844a1f5bb590b74b141cabc53c2d44a3c1b676e53c9bbfa7b45252c17cfa7a68
+SHA512: 17832de5562b3cfdb75d02319b3d28cdb51f142a7cb256f2a50ec3dd7e003f7581527190bed82810e8b3a0006a35bd91aa862f0cc73b63fbff3e1113c0caaee3
+Homepage: https://www.freedesktop.org/wiki/Software/systemd
+Description: systemd development files
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: eb131ce1d6cce8efc52306fe1345c633
+
+Package: sysvinit-utils
+Architecture: armhf
+Version: 3.08-6ubuntu3
+Multi-Arch: foreign
+Priority: required
+Essential: yes
+Section: admin
+Source: sysvinit
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian sysvinit maintainers <debian-init-diversity@chiark.greenend.org.uk>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 89
+Provides: lsb-base (= 11.1.0)
+Depends: libc6 (>= 2.38)
+Conflicts: lsb-base (<< 11.3~)
+Replaces: lsb-base
+Filename: pool/main/s/sysvinit/sysvinit-utils_3.08-6ubuntu3_armhf.deb
+Size: 33784
+MD5sum: 363ea5f328c0c9d999084ae652ae8da3
+SHA1: 62ef970a4dbfa93bbc943168b257f60d03467682
+SHA256: 22c4574dea693c0d137b76a203871d16131c8d586ce11d85a0cf0201ba55e770
+SHA512: 47ee23ec8d325f344cafeed7020e14e24f7d1149413df05fea049162c5207885ab8064da51d2d3bce24c5cefdfa2f2756ab78d77ce2a78b2ea95e4716cde128c
+Homepage: https://github.com/slicer69/sysvinit
+Description: System-V-like utilities
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 6de18cd5530693b7e1a01d243c037661
+
+Package: tar
+Architecture: armhf
+Version: 1.35+dfsg-3build1
+Multi-Arch: foreign
+Priority: required
+Essential: yes
+Section: utils
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Janos Lenart <ocsi@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 548
+Pre-Depends: libacl1 (>= 2.2.23), libc6 (>= 2.38), libselinux1 (>= 3.1~)
+Suggests: bzip2, ncompress, xz-utils, tar-scripts, tar-doc
+Conflicts: cpio (<= 2.4.2-38)
+Breaks: dpkg-dev (<< 1.14.26)
+Replaces: cpio (<< 2.4.2-39)
+Filename: pool/main/t/tar/tar_1.35+dfsg-3build1_armhf.deb
+Size: 235802
+MD5sum: 07af9493305e05e9766e5259ecde209d
+SHA1: c571f34a71f5a2addc5cd1dcfeb1714192f92834
+SHA256: 23277c9a7b1d9178b67336fe6919cb0c6f0acc58d9053b9c3134fc2bd8e0ffa9
+SHA512: 4aa802a336b746df0729e851b0c43f7f7838b08647a3a13866b9689d2a5749c553bafc37c836ef95a111b8d1fb9fb3c1f952e9561920646c413c4d786b5a4137
+Homepage: https://www.gnu.org/software/tar/
+Description: GNU version of the tar archiving utility
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 48033bf96442788d1f697785773ad9bb
+
+Package: ubuntu-keyring
+Architecture: all
+Version: 2023.11.28.1
+Multi-Arch: foreign
+Priority: important
+Build-Essential: yes
+Section: misc
+Origin: Ubuntu
+Maintainer: Dimitri John Ledkov <dimitri.ledkov@canonical.com>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 29
+Breaks: ubuntu-cloudimage-keyring (<< 2018.02.05)
+Replaces: ubuntu-cloudimage-keyring (<< 2018.02.05)
+Filename: pool/main/u/ubuntu-keyring/ubuntu-keyring_2023.11.28.1_all.deb
+Size: 11124
+MD5sum: 9f213cbfbe7b9c1b663c7a32df8fafd6
+SHA1: 37fa64dcf67619eb5dced86bdfa9a38973da507a
+SHA256: 36de43b15853ccae0028e9a767613770c704833f82586f28eb262f0311adb8a8
+SHA512: b58f1a3c4066fddfe3daf151a7526ca91b24cdb1a5eb6f6fdc655b37f6226e5332eee23e23089f8f046351627f6190a946ab8c48dc6d502c84376891b4c92f56
+Description: GnuPG keys of the Ubuntu archive
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 50b1d2c58bfd75a47173455de2fe5cfe
+
+Package: util-linux
+Architecture: armhf
+Version: 2.39.3-9ubuntu6
+Multi-Arch: foreign
+Priority: required
+Essential: yes
+Section: utils
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: util-linux packagers <util-linux@packages.debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 3648
+Provides: hardlink
+Pre-Depends: libblkid1 (>= 2.37.2), libc6 (>= 2.38), libcap-ng0 (>= 0.7.9), libcrypt1 (>= 1:4.1.0), libmount1 (>= 2.39.1), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~), libsmartcols1 (>= 2.38), libsystemd0, libtinfo6 (>= 6), libudev1 (>= 183), libuuid1 (>= 2.16), zlib1g (>= 1:1.1.4)
+Recommends: sensible-utils
+Suggests: dosfstools, kbd, util-linux-extra, util-linux-locales
+Conflicts: hardlink
+Replaces: hardlink
+Filename: pool/main/u/util-linux/util-linux_2.39.3-9ubuntu6_armhf.deb
+Size: 1216338
+MD5sum: 791f4e9c49f5ca5bc53f7524fd273982
+SHA1: ec81354997b8093996f5bb8b80baf648826898a6
+SHA256: 7eab1661cbdf64bf41142deed717df5235e2c8d19b6b86af10f959953fe41f95
+SHA512: 796472e39fd944f6631a0c2a1f467a0d607664b377889616446e25e3ec5228c6ec724d719a693291f35fb4e798850f2617d94e91c0bdb1a72141afb79fe34c86
+Homepage: https://www.kernel.org/pub/linux/utils/util-linux/
+Description: miscellaneous system utilities
+Task: cloud-minimal, minimal
+Description-md5: 33d0291a69ffd307cfba295915df602a
+
+Package: wget
+Architecture: armhf
+Version: 1.21.4-1ubuntu4
+Multi-Arch: foreign
+Priority: standard
+Section: web
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Noël Köthe <noel@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 784
+Depends: libc6 (>= 2.38), libidn2-0 (>= 0.6), libpcre2-8-0 (>= 10.22), libpsl5t64 (>= 0.16.0), libssl3t64 (>= 3.0.0), libuuid1 (>= 2.16), zlib1g (>= 1:1.1.4)
+Recommends: ca-certificates
+Conflicts: wget-ssl
+Filename: pool/main/w/wget/wget_1.21.4-1ubuntu4_armhf.deb
+Size: 316756
+MD5sum: ed08e12cd4f2c296b4ec9289f020dc8a
+SHA1: 46fd9b43fa68538bb8966160a3bb99d7d09cba68
+SHA256: 8d4920b8947aeb45ae97e7cea0ce6057ab440b9a8215e588103bbc893c3d346b
+SHA512: 5ef7eea38850880a3bc6d1ba793b68c2c64379881afe928e6044dc334b463870a81c0dcc3465780df14d95a87d451ed85695df4e3a2a8af66752d9f30071b55d
+Homepage: https://www.gnu.org/software/wget/
+Description: retrieves files from the web
+Task: cloud-minimal, standard, ubuntu-wsl
+Description-md5: 63a4a740bcd9e8e94bf661e4f1806e02
+
+Package: zlib1g
+Architecture: armhf
+Version: 1:1.3.dfsg-3.1ubuntu2
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: zlib
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Mark Brown <broonie@debian.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 117
+Provides: libz1
+Depends: libc6 (>= 2.4)
+Conflicts: zlib1 (<= 1:1.0.4-7)
+Breaks: libxml2 (<< 2.7.6.dfsg-2), texlive-binaries (<< 2023.20230311.66589-8)
+Filename: pool/main/z/zlib/zlib1g_1.3.dfsg-3.1ubuntu2_armhf.deb
+Size: 49190
+MD5sum: 5a38ba9004004e28cf448610cb4115fc
+SHA1: 2d1de91e3694381dc7e7aee78facdef6f5486d29
+SHA256: df86f129cef95044bddc9cd920c1e0e478d42164c7323c4ec02a6a42b81324c6
+SHA512: eca5c95b768fdd7af81cfabf23197974d7d832c2c1e77a69d265e59143dc3b5a2ee912f4ad24fe73c380fb8258048d2ef5cb1367e205c4696162158e00430126
+Homepage: http://zlib.net/
+Description: compression library - runtime
+Task: cloud-minimal, minimal, server-minimal
+Description-md5: 567f396aeeb2b2b63295099aed237057
+

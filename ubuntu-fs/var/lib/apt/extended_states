@@ -1,0 +1,388 @@
+Package: libdb5.3t64
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libparted2t64
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libkeyutils1
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libpolkit-agent-1-0
+Architecture: armhf
+Auto-Installed: 1
+
+Package: udev
+Architecture: armhf
+Auto-Installed: 1
+
+Package: krb5-locales
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libsecret-1-0
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libgssapi-krb5-2
+Architecture: armhf
+Auto-Installed: 1
+
+Package: readline-common
+Architecture: armhf
+Auto-Installed: 1
+
+Package: dosfstools
+Architecture: armhf
+Auto-Installed: 1
+
+Package: dbus-user-session
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libldap2
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libblockdev-part3
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libtirpc3t64
+Architecture: armhf
+Auto-Installed: 1
+
+Package: gpg
+Architecture: armhf
+Auto-Installed: 1
+
+Package: polkitd
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libtirpc-common
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libblockdev-swap3
+Architecture: armhf
+Auto-Installed: 1
+
+Package: ntfs-3g
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libldap-common
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libgcr-4-4
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libpam-systemd
+Architecture: armhf
+Auto-Installed: 1
+
+Package: sgml-base
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libbytesize1
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libsasl2-modules
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libsasl2-2
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libexpat1
+Architecture: armhf
+Auto-Installed: 1
+
+Package: dbus-daemon
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libblockdev-fs3
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libnss-systemd
+Architecture: armhf
+Auto-Installed: 1
+
+Package: keyboxd
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libreadline8t64
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libatasmart4
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libdbus-1-3
+Architecture: armhf
+Auto-Installed: 1
+
+Package: dbus-bin
+Architecture: armhf
+Auto-Installed: 1
+
+Package: gnupg
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libsasl2-modules-db
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libmpfr6
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libkrb5support0
+Architecture: armhf
+Auto-Installed: 1
+
+Package: gvfs-common
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libxml2
+Architecture: armhf
+Auto-Installed: 1
+
+Package: gvfs-libs
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libglib2.0-data
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libdconf1
+Architecture: armhf
+Auto-Installed: 1
+
+Package: gpg-agent
+Architecture: armhf
+Auto-Installed: 1
+
+Package: shared-mime-info
+Architecture: armhf
+Auto-Installed: 1
+
+Package: desktop-file-utils
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libbytesize-common
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libvolume-key1
+Architecture: armhf
+Auto-Installed: 1
+
+Package: eject
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libgudev-1.0-0
+Architecture: armhf
+Auto-Installed: 1
+
+Package: lsof
+Architecture: armhf
+Auto-Installed: 1
+
+Package: xdg-user-dirs
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libfuse3-3
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libudisks2-0
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libnvme1t64
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libkrb5-3
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libblockdev-loop3
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libblockdev3
+Architecture: armhf
+Auto-Installed: 1
+
+Package: gsettings-desktop-schemas
+Architecture: armhf
+Auto-Installed: 1
+
+Package: gvfs
+Architecture: armhf
+Auto-Installed: 1
+
+Package: fuse3
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libnss3
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libk5crypto3
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libblockdev-utils3
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libpolkit-gobject-1-0
+Architecture: armhf
+Auto-Installed: 1
+
+Package: systemd-hwe-hwdb
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libsqlite3-0
+Architecture: armhf
+Auto-Installed: 1
+
+Package: pinentry-curses
+Architecture: armhf
+Auto-Installed: 1
+
+Package: gpgsm
+Architecture: armhf
+Auto-Installed: 1
+
+Package: dbus-session-bus-common
+Architecture: armhf
+Auto-Installed: 1
+
+Package: adduser
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libblockdev-mdraid3
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libgpgme11t64
+Architecture: armhf
+Auto-Installed: 1
+
+Package: dconf-gsettings-backend
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libntfs-3g89t64
+Architecture: armhf
+Auto-Installed: 1
+
+Package: parted
+Architecture: armhf
+Auto-Installed: 1
+
+Package: dirmngr
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libksba8
+Architecture: armhf
+Auto-Installed: 1
+
+Package: systemd-sysv
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libsecret-common
+Architecture: armhf
+Auto-Installed: 1
+
+Package: gnupg-utils
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libduktape207
+Architecture: armhf
+Auto-Installed: 1
+
+Package: session-migration
+Architecture: armhf
+Auto-Installed: 1
+
+Package: xml-core
+Architecture: armhf
+Auto-Installed: 1
+
+Package: gnupg-l10n
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libblockdev-nvme3
+Architecture: armhf
+Auto-Installed: 1
+
+Package: gpg-wks-client
+Architecture: armhf
+Auto-Installed: 1
+
+Package: dconf-service
+Architecture: armhf
+Auto-Installed: 1
+
+Package: dbus-system-bus-common
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libblockdev-crypto3
+Architecture: armhf
+Auto-Installed: 1
+
+Package: dbus
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libicu74
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libgck-2-2
+Architecture: armhf
+Auto-Installed: 1
+
+Package: gpgconf
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libglib2.0-0t64
+Architecture: armhf
+Auto-Installed: 1
+
+Package: libnspr4
+Architecture: armhf
+Auto-Installed: 1
+

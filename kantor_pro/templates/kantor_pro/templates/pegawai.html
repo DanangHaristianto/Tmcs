@@ -1,0 +1,15 @@
+<h2>Data Pegawai</h2>
+
+{% if user.role == 'admin' %}
+<form method="post">
+    <input name="nama" placeholder="Nama">
+    <input name="jabatan" placeholder="Jabatan">
+    <button>Tambah</button>
+</form>
+{% endif %}
+
+{% for p in data %}
+<p>{{p.nama}} - {{p.jabatan}}</p>
+{% endfor %}
+
+<a href="/dashboard">Kembali</a>

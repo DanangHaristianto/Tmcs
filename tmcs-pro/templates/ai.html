@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<body style="background:#111;color:white;font-family:sans-serif">
+
+<h2>🤖 AI Command</h2>
+
+<input id="q" placeholder="ketik perintah...">
+<button onclick="send()">Kirim</button>
+
+<p id="res"></p>
+
+<script>
+function send(){
+    let q=document.getElementById("q").value;
+    fetch("/ai?q="+q)
+    .then(r=>r.json())
+    .then(d=>document.getElementById("res").innerText=d.response)
+}
+</script>
+
+<a href="/">Home</a>
+
+</body>
+</html>

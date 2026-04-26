@@ -1,0 +1,15 @@
+3496d2dc3679b16b258398a2e5d9b220  usr/sbin/dump.exfat
+b64350307cf4d77ff6f92010af8ebd2f  usr/sbin/exfat2img
+b5edd914574c0b00c307753cf00c1c48  usr/sbin/exfatlabel
+12f735fee3963b988ef0ba48f4b11d18  usr/sbin/fsck.exfat
+31ad611fa8e1df875bfb1a80471f92c8  usr/sbin/mkfs.exfat
+7bd6e03a2d3df90ece33df5f67127df6  usr/sbin/tune.exfat
+c59d2c363f6bb60164ea7641f5483779  usr/share/doc/exfatprogs/changelog.Debian.gz
+ca79100323ac97698840acdefad82bfa  usr/share/doc/exfatprogs/changelog.gz
+c04447e2202e858f705e1dc516680c75  usr/share/doc/exfatprogs/copyright
+edaa98e8083cf7e254ff0399e461c064  usr/share/man/man8/dump.exfat.8.gz
+3a9a133d5f95a07b76d48e9da002bc23  usr/share/man/man8/exfat2img.8.gz
+c70997e92606a1fc3d1ca172b0d16550  usr/share/man/man8/exfatlabel.8.gz
+d8837e8f30dc8065afbde4453371050c  usr/share/man/man8/fsck.exfat.8.gz
+2176dad5e201e15e6bd6596252639a4a  usr/share/man/man8/mkfs.exfat.8.gz
+13023051aaacff787aa3edb04112ae1d  usr/share/man/man8/tune.exfat.8.gz

@@ -1,0 +1,10 @@
+<h2>FILES</h2>
+<form action="/upload" method="POST" enctype="multipart/form-data">
+<input type="file" name="file"><button>Upload</button>
+</form>
+<ul>
+{% for i in items %}
+<li>{{ i }} <a href="/delete/{{ i }}">hapus</a></li>
+{% endfor %}
+</ul>
+<a href="/dashboard">Back</a>

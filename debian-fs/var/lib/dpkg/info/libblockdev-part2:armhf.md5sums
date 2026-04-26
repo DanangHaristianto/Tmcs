@@ -1,0 +1,4 @@
+93dd3f6ee4b1f755ca8e633a6c5f08d8  usr/lib/arm-linux-gnueabihf/libbd_part.so.2.0.0
+fac928c1431d3b546630912da5af6983  usr/share/doc/libblockdev-part2/changelog.Debian.gz
+922c155bcf341a506fc85204b120a511  usr/share/doc/libblockdev-part2/copyright
+5b5a7dd7540302a7677d5215bf06c252  usr/share/lintian/overrides/libblockdev-part2

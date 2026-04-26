@@ -1,0 +1,6 @@
+4d52ed0bc9a9723f215774274dccccec  usr/lib/arm-linux-gnueabihf/libnspr4.so
+136f3130436d89c3e5879f402edca599  usr/lib/arm-linux-gnueabihf/libplc4.so
+1cd3811ae21f888b4e578971756bd587  usr/lib/arm-linux-gnueabihf/libplds4.so
+368e9eff4a93253b0385ab2d043b20eb  usr/share/doc/libnspr4/changelog.Debian.gz
+2ae748954a6f3c3ba31ce8a6e29fb484  usr/share/doc/libnspr4/copyright
+8442777d2d9409b6d1e3422a1288fc69  usr/share/lintian/overrides/libnspr4

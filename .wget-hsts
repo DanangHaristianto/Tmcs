@@ -1,0 +1,7 @@
+# HSTS 1.0 Known Hosts database for GNU Wget.
+# Edit at your own risk.
+# <hostname>	<port>	<incl. subdomains>	<created>	<max-age>
+artifacts.kali.org	0	0	1776522588	2592000
+raw.githubusercontent.com	0	0	1776788491	31536000
+github.com	0	1	1776594081	31536000
+image-nethunter.kali.org	0	0	1776522587	2592000

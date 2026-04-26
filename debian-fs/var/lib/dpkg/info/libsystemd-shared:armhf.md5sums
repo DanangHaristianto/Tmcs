@@ -1,0 +1,6 @@
+a1170495a5e603e28484576d98e48a77  usr/lib/arm-linux-gnueabihf/systemd/libsystemd-core-252.so
+b568e133f3b12cf120f8b77549c6f113  usr/lib/arm-linux-gnueabihf/systemd/libsystemd-shared-252.so
+6eb135b4151ac6d07c1600ef3beafcd4  usr/share/doc/libsystemd-shared/NEWS.Debian.gz
+b71142f42439e93ca4c37d9f718fe5df  usr/share/doc/libsystemd-shared/changelog.Debian.gz
+b16a86fb841b001b52a5c5caccf526c2  usr/share/doc/libsystemd-shared/copyright
+c9a3d70ca723577ab38bea04769037ac  usr/share/lintian/overrides/libsystemd-shared
